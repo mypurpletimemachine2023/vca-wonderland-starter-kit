@@ -1,67 +1,43 @@
-# Wonderland Workshop
+# Wonderland Hustle • Build Your First Wonderland
 
-**VCA Game Engine · Creator 0.2 • Wonderland Hustle 1.3.1**
+[Play Wonderland](https://vibecodearcade.com/wonderland) · [Edit the city in Creator 0.2](https://vibecodearcade.com/games/wonderland/creator/index.html) · [19-page Meshy field guide](docs/Field-Guide.pdf) · [Generation references and original models](source-art/manifest.json)
 
-Build a road through a snowy market. Take a courier job or smash the striped walls on the way to the heart arch. Change the same street in a browser editor, press Play and inspect the result.
+![The Meshy roadster entering Chaos Lane](docs/city.jpg)
 
-[Play Wonderland Hustle](https://vibecodearcade.com/wonderland) · [Try Creator](https://vibecodearcade.com/games/wonderland/starter/creator/index.html) · [Read the 19-page field guide](docs/Field-Guide.pdf) · [See eight system cards](docs/showcase)
-
-![Bell Gate in Creator](docs/showcase/01-creator.png)
+**Alpha 1.3.3** includes the full drivable city, the Queen’s Tea Tax campaign, the woodland approach, the Meshy hovercar and Creator. In Chaos Lane, smash the peppermint fence, stall and Graham Cracker Jail gate to escape. Destruction is authored. Roads, quest actors and many buildings stay intact.
 
 ## Run locally
 
-Use Node 20 or newer, npm and a browser with WebGL 2. The runtime uses the vendored Three.js distribution. No accounts, build service, model provider or API keys are needed.
+Use Node 20+, npm and a WebGL 2 browser. Allow about 1 GB for the checkout and Git history. The original art stays out of the runtime build.
 
 ```sh
-git clone https://github.com/mypurpletimemachine2023/vca-wonderland-starter-kit.git
+git clone --depth 1 https://github.com/mypurpletimemachine2023/vca-wonderland-starter-kit.git
 cd vca-wonderland-starter-kit
 npm ci
 npm run dev
 ```
 
-Open [your local workshop](http://127.0.0.1:4173/). Stop the server with Ctrl+C. Run `npm test`, then `npm run build` and `npm run preview` for the packaged version. A static host can serve the contents of `dist/` at a subpath. Use HTTPS and serve .mjs as JavaScript. Use a fresh build directory for release. Do not open the HTML with a file URL.
+Open [the city editor](http://127.0.0.1:4173/city/creator/index.html) or [play the story](http://127.0.0.1:4173/city/index.html). Run `npm test`, `npm run build` and `npm run preview` to check the static distribution. Serve dist over HTTPS with .mjs as JavaScript.
 
-## First experiment
+## First edit
 
-1. Open Creator. Select **Peppermint wall** in Scene. Change the tint and toggle Breakable in the inspector. Play to compare both settings.
-2. Press E beside Pip. Choose 1 for delivery or 2 to clear three walls. Press E to enter the car. W accelerates. S brakes or reverses. A and D steer. Hold Shift in a turn for a slide.
-3. In the delivery job, collect three notes and head for the arch. Avoiding walls protects your bonus. In the other job, break three walls before the arch. Try F on foot next to a striped wall. R restarts the sample.
-4. Stop restores the document. Undo or redo to compare. Save stores the project in this browser. Export a JSON file before switching machines. Reimport your own GLBs in Assets on the destination device before importing the project.
+1. Open Scene and select the Tea Cart or tap Keep in the location bar. Focus with F. On touch, drag to orbit, pinch to zoom and pan with two fingers.
+2. Open Inspect and change Lighting. Undo and redo, then Save to keep the local project. Test changes on a copy before moving landmarks. Quest pins and batched collision geometry may retain authored locations.
+3. Press Drive. Steer with WASD or the joystick, drift with C, boost with Shift and toggle hover with Space. Drive straight through the three barricades. Stop returns to the edit document. Story begins separately in the woods.
+4. Bring self-contained GLBs into Assets. Models stay in this browser. Project JSON does not embed the binaries.
 
-Use the touch buttons on the sample or open Scene and Inspect in the tablet editor. Desktop is recommended for precise edits. In the standalone sample, Comic turns the screen shader on and off. Wonderland's commercial controls differ. In that game C drifts, Shift boosts and Space toggles hover.
+## Find the systems
 
-## Find the code
-
-| Change | Start here |
+| System | Source |
 |---|---|
-| Dialogue, quest choices, scoring, fragment pool | [sample/sample.mjs](sample/sample.mjs) |
-| Roads, character and vehicle shapes | [sample/village.mjs](sample/village.mjs) |
-| Walk, steering, drift and collisions | [sample/drive.mjs](sample/drive.mjs), [controller](game/player-controller.mjs), [handling](game/handling.mjs) |
-| Gizmos, play isolation and document history | [creator/editor.mjs](creator/editor.mjs), [scene](creator/scene.mjs), [project format](docs/PROJECT.md) |
-| Import and inspect a self-contained model | [creator/local.mjs](creator/local.mjs), [test GLB](sample/example.glb) |
-| Staged breakage and pursuit | [game/structures.mjs](game/structures.mjs), [police](game/cheshire-police.mjs), [tests](tests/district.test.mjs) |
-| Full campaign logic | [dialogue](game/ult-dialogue.mjs), [kingdom](game/ult-kingdom.mjs), [Tea Tax](game/tax.mjs) |
-| Comic rendering | [game/comic-filter.mjs](game/comic-filter.mjs) |
+| Full game and creator view | [Game](city/wonderland-mission01-game.mjs), [Creator version](city/city-editor.mjs), [scene bindings](city/creator/adapter.mjs) |
+| Driving and Alice | [Handling](city/handling.mjs), [controller](city/player-controller.mjs), [animation differences](city/README.md) |
+| Story | [Dialogue](city/ult-dialogue.mjs), [Tea Tax](city/tax.mjs) |
+| Damage and escape | [Damage](city/ult-damage.mjs), [structures](city/structures.mjs), [patrol](city/cheshire-police.mjs) |
+| Meshy workflow | [Runtime models](city/assets/wonderland/mission01), [sources](source-art), [illustrations](docs/showcase) |
 
-**What runs in this clone.** Bell Gate is the playable replacement scene. Creator and Play sample use the same scene factory. The game directory also includes the cleared Wonderland campaign source for study. The full-city entry module expects the [campaign shell](game/campaign.html.txt) and commercial assets. Its asset paths document the production layout. There is no automatic fetch of commercial content when playing the kit. A complete commercial-game rebuild requires separately supplied art, sound, motion clips and model partitions. See [asset rights](ASSET_LICENSES.md).
+The city and editor use separate entry modules. Mirror gameplay changes in both when modifying them. The earlier Bell Gate tutorial remains at /sample/ and /creator/ locally. Its reference modules in game/ and tests are separate from city/.
 
-## Browser checks
+## Permissions
 
-The Node tests run with no browser dependencies. Optional browser harnesses use Playwright and Chrome installed separately. Run the dev server first. For example in PowerShell with Chrome available:
-
-```powershell
-npm install --no-save --package-lock=false playwright
-$env:BROWSER_CHANNEL = 'chrome'
-$env:BASE_URL = 'http://127.0.0.1:4173/'
-$env:EVIDENCE_DIR = '../qa-captures'
-node tests/sample-browser.cjs $env:BASE_URL $env:EVIDENCE_DIR
-node tests/creator-browser.cjs
-$env:TOUCH = '1'
-node tests/creator-browser.cjs
-```
-
-Use a disposable browser profile for these tests. The sample harness uses virtual time. Touch emulation does not certify an iPad. Imported projects are data only. Save a copy before clearing browser storage. A lost graphics context requires a viewport reload.
-
-## Reuse
-
-[MIT](LICENSE) covers the cleared VCA code and documentation. [Third-party notices](THIRD_PARTY_NOTICES.md) and [asset terms](ASSET_LICENSES.md) travel with distributions. Build your own identity and check the rights of new files before shipping.
+The [MIT license](LICENSE) covers VCA code. Read the [asset register](ASSET_LICENSES.md) and [third-party notices](THIRD_PARTY_NOTICES.md) before sharing art or publishing a remix.

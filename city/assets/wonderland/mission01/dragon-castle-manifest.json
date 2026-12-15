@@ -1,0 +1,117 @@
+{
+  "key": "dragonCastle",
+  "sourceFile": "Meshy_AI_Gingerbread_Dragon_Castle_20261208_texture.glb",
+  "sourceBytes": 226626380,
+  "sourceSha256": "c18fd24a629f9b8eef1dbaae381907df74b80c2791f5ffb3950d182ed481b7cc",
+  "runtimeFile": "gingerbread-dragon-castle.glb",
+  "runtimeBytes": 6775376,
+  "runtimeSha256": "75dbbb857f98a02185010a4305071a3fdb3c496a7cb6b1cc74c0dfe3ed96b72c",
+  "sourceInspection": {
+    "vertices": 3384478,
+    "triangles": 6181252,
+    "animationClips": 0,
+    "meshes": 1,
+    "materials": 1,
+    "skins": 0,
+    "meshLocalBounds": {
+      "min": [
+        -0.9517719745635986,
+        -0.5894219875335693,
+        -0.5727030038833618
+      ],
+      "max": [
+        0.9514740109443665,
+        0.5909850001335144,
+        0.576545000076294
+      ],
+      "size": [
+        1.903245985507965,
+        1.1804069876670837,
+        1.1492480039596558
+      ]
+    },
+    "meshNodes": [
+      {
+        "matrix": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "mesh": 0
+      }
+    ]
+  },
+  "runtimeInspection": {
+    "vertices": 79349,
+    "triangles": 92668,
+    "animationClips": 0,
+    "meshes": 1,
+    "materials": 1,
+    "skins": 0,
+    "meshLocalBounds": {
+      "min": [
+        -0.9514819979667664,
+        -0.5894200205802917,
+        -0.5725799798965454
+      ],
+      "max": [
+        0.9511629939079285,
+        0.5909299850463867,
+        0.5759760141372681
+      ],
+      "size": [
+        1.9026449918746948,
+        1.1803500056266785,
+        1.1485559940338135
+      ]
+    },
+    "meshNodes": [
+      {
+        "mesh": 0
+      }
+    ]
+  },
+  "textures": [],
+  "optimization": "glTF Transform CLI4.2.1 optimize simplify ratio0.03 then simplify ratio0.5 when over120K triangles; error0.005 border locked; texture repack1024; no Draco",
+  "provenance": "Actual local Meshy GLB supplied by Alex. Original remains untouched in Downloads. No independent license assertion.",
+  "visualIdentity": "Filename identifies gingerbread dragon castle; actual dragon/mouth appearance requires browser visual inspection.",
+  "runtimeTextureInspection": [
+    {
+      "image": 0,
+      "role": "color",
+      "mimeType": "image/jpeg",
+      "width": 1024,
+      "height": 1024,
+      "runtimeBytes": 675614
+    },
+    {
+      "image": 1,
+      "role": "data",
+      "mimeType": "image/png",
+      "width": 1024,
+      "height": 1024,
+      "runtimeBytes": 811560
+    },
+    {
+      "image": 2,
+      "role": "data",
+      "mimeType": "image/png",
+      "width": 1024,
+      "height": 1024,
+      "runtimeBytes": 1635449
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "format": "rgba-png",
+  "origin": "top-left",
+  "atlases": {
+    "Playing-Card-NPCs.png": {
+      "size": [
+        1448,
+        1086
+      ],
+      "frames": {
+        "heart-idle": {
+          "rect": [
+            0,
+            0,
+            348,
+            356
+          ],
+          "file": "individual/heart-idle.png",
+          "pivotUV": [
+            0.5,
+            0.02072538860103627
+          ]
+        },
+        "spade-idle": {
+          "rect": [
+            348,
+            0,
+            351,
+            356
+          ],
+          "file": "individual/spade-idle.png",
+          "pivotUV": [
+            0.5,
+            0.02072538860103627
+          ]
+        },
+        "diamond-idle": {
+          "rect": [
+            699,
+            0,
+            362,
+            356
+          ],
+          "file": "individual/diamond-idle.png",
+          "pivotUV": [
+            0.5,
+            0.02072538860103627
+          ]
+        },
+        "club-idle": {
+          "rect": [
+            1061,
+            0,
+            387,
+            356
+          ],
+          "file": "individual/club-idle.png",
+          "pivotUV": [
+            0.5,
+            0.02072538860103627
+          ]
+        },
+        "heart-stride": {
+          "rect": [
+            0,
+            356,
+            348,
+            348
+          ],
+          "file": "individual/heart-stride.png",
+          "pivotUV": [
+            0.5,
+            0.02072538860103627
+          ]
+        },
+        "spade-stride": {
+          "rect": [
+            348,
+            356,
+            351,
+            348
+          ],
+          "file": "individual/spade-stride.png",
+          "pivotUV": [
+            0.5,
+            0.02072538860103627
+          ]
+        },
+        "diamond-stride": {
+          "rect": [
+            699,
+            356,
+            362,
+            348
+          ],
+          "file": "individual/diamond-stride.png",
+          "pivotUV": [
+            0.5,
+            0.02072538860103627
+          ]
+        },
+        "club-stride": {
+          "rect": [
+            1061,
+            356,
+            387,
+            348
+          ],
+          "file": "individual/club-stride.png",
+          "pivotUV": [
+            0.5,
+            0.02072538860103627
+          ]
+        },
+        "heart-profile": {
+          "rect": [
+            0,
+            704,
+            348,
+            382
+          ],
+          "file": "individual/heart-profile.png",
+          "pivotUV": [
+            0.5,
+            0.02072538860103627
+          ]
+        },
+        "spade-profile": {
+          "rect": [
+            348,
+            704,
+            351,
+            382
+          ],
+          "file": "individual/spade-profile.png",
+          "pivotUV": [
+            0.5,
+            0.02072538860103627
+          ]
+        },
+        "diamond-profile": {
+          "rect": [
+            699,
+            704,
+            362,
+            382
+          ],
+          "file": "individual/diamond-profile.png",
+          "pivotUV": [
+            0.5,
+            0.02072538860103627
+          ]
+        },
+        "club-profile": {
+          "rect": [
+            1061,
+            704,
+            387,
+            382
+          ],
+          "file": "individual/club-profile.png",
+          "pivotUV": [
+            0.5,
+            0.02072538860103627
+          ]
+        }
+      }
+    },
+    "Wonderland-Sky-Sprites.png": {
+      "size": [
+        1536,
+        1024
+      ],
+      "frames": {
+        "eye-open": {
+          "rect": [
+            0,
+            0,
+            501,
+            487
+          ],
+          "file": "individual/eye-open.png",
+          "pivotUV": [
+            0.5,
+            0.5
+          ]
+        },
+        "eye-half": {
+          "rect": [
+            501,
+            0,
+            510,
+            487
+          ],
+          "file": "individual/eye-half.png",
+          "pivotUV": [
+            0.5,
+            0.5
+          ]
+        },
+        "eye-shut": {
+          "rect": [
+            1011,
+            0,
+            525,
+            487
+          ],
+          "file": "individual/eye-shut.png",
+          "pivotUV": [
+            0.5,
+            0.5
+          ]
+        },
+        "watcher-cloud": {
+          "rect": [
+            0,
+            487,
+            501,
+            537
+          ],
+          "file": "individual/watcher-cloud.png",
+          "pivotUV": [
+            0.5,
+            0.5
+          ]
+        },
+        "cheshire-grin": {
+          "rect": [
+            501,
+            487,
+            510,
+            537
+          ],
+          "file": "individual/cheshire-grin.png",
+          "pivotUV": [
+            0.5,
+            0.5
+          ]
+        },
+        "pocket-watch": {
+          "rect": [
+            1011,
+            487,
+            525,
+            537
+          ],
+          "file": "individual/pocket-watch.png",
+          "pivotUV": [
+            0.5,
+            0.5
+          ]
+        }
+      }
+    }
+  },
+  "queen": {
+    "file": "Queen-of-Hearts.png",
+    "pivotUV": [
+      0.49853515625,
+      0.0
+    ],
+    "use": "skyline billboard",
+    "size": [
+      1024,
+      1536
+    ]
+  }
+}

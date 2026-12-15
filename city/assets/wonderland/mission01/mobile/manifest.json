@@ -1,0 +1,757 @@
+{
+  "version": 1,
+  "method": "Texture-only resize; all non-image bufferViews byte-verified; JPEG q95 for resized JPEG only; PNG retained for data maps; originals retained.",
+  "assets": {
+    "alice": {
+      "file": "alice-patchwork.glb",
+      "cap": 1024,
+      "originalBytes": 4517724,
+      "mobileBytes": 3758320,
+      "originalSha256": "9fe1a0698a7b7be6e2180b13a5c9f319609dea9e2197938944d21dffa2801d15",
+      "mobileSha256": "3bb35b3895071b66d35c0748afc17586842f926a4155e8fbbaca0f8861479d3a",
+      "images": [
+        {
+          "index": 0,
+          "mimeType": "image/png",
+          "beforeDimensions": [
+            1024,
+            1024
+          ],
+          "afterDimensions": [
+            1024,
+            1024
+          ],
+          "beforeBytes": 1741375,
+          "afterBytes": 1741375,
+          "rgbaMipBytesBefore": 5592405,
+          "rgbaMipBytesAfter": 5592405
+        },
+        {
+          "index": 1,
+          "mimeType": "image/jpeg",
+          "beforeDimensions": [
+            2048,
+            2048
+          ],
+          "afterDimensions": [
+            1024,
+            1024
+          ],
+          "beforeBytes": 1440482,
+          "afterBytes": 681080,
+          "rgbaMipBytesBefore": 22369621,
+          "rgbaMipBytesAfter": 5592405
+        },
+        {
+          "index": 2,
+          "mimeType": "image/png",
+          "beforeDimensions": [
+            1024,
+            1024
+          ],
+          "afterDimensions": [
+            1024,
+            1024
+          ],
+          "beforeBytes": 597581,
+          "afterBytes": 597581,
+          "rgbaMipBytesBefore": 5592405,
+          "rgbaMipBytesAfter": 5592405
+        }
+      ],
+      "nonImageViewsVerified": 4,
+      "geometryAnimationSha256": "3a1aa8e097e90536482f70711fc9626d8bd652d22e41999e6bc2337e821f4c0b",
+      "rgbaMipBytesBefore": 33554431,
+      "rgbaMipBytesAfter": 16777215
+    },
+    "hare": {
+      "file": "clockwork-hare.glb",
+      "cap": 1024,
+      "originalBytes": 6045568,
+      "mobileBytes": 6045568,
+      "originalSha256": "8aafbfd9c7373b4c447703688bdbe6195856985f41e89f9025e4c11e5d29e510",
+      "mobileSha256": "8aafbfd9c7373b4c447703688bdbe6195856985f41e89f9025e4c11e5d29e510",
+      "images": [
+        {
+          "index": 0,
+          "mimeType": "image/jpeg",
+          "beforeDimensions": [
+            1024,
+            1024
+          ],
+          "afterDimensions": [
+            1024,
+            1024
+          ],
+          "beforeBytes": 422888,
+          "afterBytes": 422888,
+          "rgbaMipBytesBefore": 5592405,
+          "rgbaMipBytesAfter": 5592405
+        },
+        {
+          "index": 1,
+          "mimeType": "image/png",
+          "beforeDimensions": [
+            1024,
+            1024
+          ],
+          "afterDimensions": [
+            1024,
+            1024
+          ],
+          "beforeBytes": 666602,
+          "afterBytes": 666602,
+          "rgbaMipBytesBefore": 5592405,
+          "rgbaMipBytesAfter": 5592405
+        },
+        {
+          "index": 2,
+          "mimeType": "image/png",
+          "beforeDimensions": [
+            1024,
+            1024
+          ],
+          "afterDimensions": [
+            1024,
+            1024
+          ],
+          "beforeBytes": 1392537,
+          "afterBytes": 1392537,
+          "rgbaMipBytesBefore": 5592405,
+          "rgbaMipBytesAfter": 5592405
+        }
+      ],
+      "nonImageViewsVerified": 2,
+      "geometryAnimationSha256": "81365fbc4a3ed42c0e989f5604015afc9ba36ba14b1e07a0e6afed1eebd422d0",
+      "rgbaMipBytesBefore": 16777215,
+      "rgbaMipBytesAfter": 16777215
+    },
+    "roadster": {
+      "file": "queen-roadster.glb",
+      "cap": 1024,
+      "originalBytes": 8260008,
+      "mobileBytes": 8260008,
+      "originalSha256": "4787314de0f52992a5fab6f7f9a491c474ec25d6e98034ea811580414d3fce19",
+      "mobileSha256": "4787314de0f52992a5fab6f7f9a491c474ec25d6e98034ea811580414d3fce19",
+      "images": [
+        {
+          "index": 0,
+          "mimeType": "image/jpeg",
+          "beforeDimensions": [
+            1024,
+            1024
+          ],
+          "afterDimensions": [
+            1024,
+            1024
+          ],
+          "beforeBytes": 483259,
+          "afterBytes": 483259,
+          "rgbaMipBytesBefore": 5592405,
+          "rgbaMipBytesAfter": 5592405
+        },
+        {
+          "index": 1,
+          "mimeType": "image/png",
+          "beforeDimensions": [
+            1024,
+            1024
+          ],
+          "afterDimensions": [
+            1024,
+            1024
+          ],
+          "beforeBytes": 1225158,
+          "afterBytes": 1225158,
+          "rgbaMipBytesBefore": 5592405,
+          "rgbaMipBytesAfter": 5592405
+        },
+        {
+          "index": 2,
+          "mimeType": "image/png",
+          "beforeDimensions": [
+            1024,
+            1024
+          ],
+          "afterDimensions": [
+            1024,
+            1024
+          ],
+          "beforeBytes": 1290693,
+          "afterBytes": 1290693,
+          "rgbaMipBytesBefore": 5592405,
+          "rgbaMipBytesAfter": 5592405
+        }
+      ],
+      "nonImageViewsVerified": 2,
+      "geometryAnimationSha256": "a198cb6e50219a1fb9521d2c28aa058c8c621dc3261e0467ba73cc486aad89fc",
+      "rgbaMipBytesBefore": 16777215,
+      "rgbaMipBytesAfter": 16777215
+    },
+    "castle": {
+      "file": "house-of-cards-castle.glb",
+      "cap": 512,
+      "originalBytes": 6484848,
+      "mobileBytes": 4390604,
+      "originalSha256": "d7cf78a40578cfb6a5483a74745649b7ac58b2e416673497e5b0dd67d49d2554",
+      "mobileSha256": "48bfa09eb9fd83660e1ac52970bcfcea66ce804a8e33cd376994afab4b3982cc",
+      "images": [
+        {
+          "index": 0,
+          "mimeType": "image/jpeg",
+          "beforeDimensions": [
+            1024,
+            1024
+          ],
+          "afterDimensions": [
+            512,
+            512
+          ],
+          "beforeBytes": 572496,
+          "afterBytes": 258835,
+          "rgbaMipBytesBefore": 5592405,
+          "rgbaMipBytesAfter": 1398101
+        },
+        {
+          "index": 1,
+          "mimeType": "image/png",
+          "beforeDimensions": [
+            1024,
+            1024
+          ],
+          "afterDimensions": [
+            512,
+            512
+          ],
+          "beforeBytes": 776902,
+          "afterBytes": 241509,
+          "rgbaMipBytesBefore": 5592405,
+          "rgbaMipBytesAfter": 1398101
+        },
+        {
+          "index": 2,
+          "mimeType": "image/png",
+          "beforeDimensions": [
+            1024,
+            1024
+          ],
+          "afterDimensions": [
+            512,
+            512
+          ],
+          "beforeBytes": 1598160,
+          "afterBytes": 352968,
+          "rgbaMipBytesBefore": 5592405,
+          "rgbaMipBytesAfter": 1398101
+        }
+      ],
+      "nonImageViewsVerified": 2,
+      "geometryAnimationSha256": "f415bab17ff0c0225f51b9f8b943d6e12c1ea5769600c0c26bd1e9d66cc30381",
+      "rgbaMipBytesBefore": 16777215,
+      "rgbaMipBytesAfter": 4194303
+    },
+    "teaCart": {
+      "file": "teapot-tea-cart.glb",
+      "cap": 512,
+      "originalBytes": 6738116,
+      "mobileBytes": 4816920,
+      "originalSha256": "a22aa544a906ba9450b403a8e614d45a943fd91e137d2b1004d0767a5a65417b",
+      "mobileSha256": "5f6f2d8a1bbc5af203fb0de61df19d504d7e3c4b5a2b19beb0fccb11bd7b401a",
+      "images": [
+        {
+          "index": 0,
+          "mimeType": "image/jpeg",
+          "beforeDimensions": [
+            1024,
+            1024
+          ],
+          "afterDimensions": [
+            512,
+            512
+          ],
+          "beforeBytes": 481186,
+          "afterBytes": 242684,
+          "rgbaMipBytesBefore": 5592405,
+          "rgbaMipBytesAfter": 1398101
+        },
+        {
+          "index": 1,
+          "mimeType": "image/png",
+          "beforeDimensions": [
+            1024,
+            1024
+          ],
+          "afterDimensions": [
+            512,
+            512
+          ],
+          "beforeBytes": 993989,
+          "afterBytes": 308858,
+          "rgbaMipBytesBefore": 5592405,
+          "rgbaMipBytesAfter": 1398101
+        },
+        {
+          "index": 2,
+          "mimeType": "image/png",
+          "beforeDimensions": [
+            1024,
+            1024
+          ],
+          "afterDimensions": [
+            512,
+            512
+          ],
+          "beforeBytes": 1277245,
+          "afterBytes": 279689,
+          "rgbaMipBytesBefore": 5592405,
+          "rgbaMipBytesAfter": 1398101
+        }
+      ],
+      "nonImageViewsVerified": 2,
+      "geometryAnimationSha256": "288886777c939d4746b0c928a3f4145d1508e8a553e36f7dd16cff2c5377cb31",
+      "rgbaMipBytesBefore": 16777215,
+      "rgbaMipBytesAfter": 4194303
+    },
+    "teaGarden": {
+      "file": "queens-tea-garden.glb",
+      "cap": 512,
+      "originalBytes": 4241904,
+      "mobileBytes": 2284560,
+      "originalSha256": "b2c43a451a05dcf2dd66411148dbcce413f63dc742c0ce473d9b557bd371939a",
+      "mobileSha256": "83d6402853c974daa703c3c9ddd652bacab9492c4170b9b90725719c2ffaf67b",
+      "images": [
+        {
+          "index": 0,
+          "mimeType": "image/jpeg",
+          "beforeDimensions": [
+            1024,
+            1024
+          ],
+          "afterDimensions": [
+            512,
+            512
+          ],
+          "beforeBytes": 460238,
+          "afterBytes": 228518,
+          "rgbaMipBytesBefore": 5592405,
+          "rgbaMipBytesAfter": 1398101
+        },
+        {
+          "index": 1,
+          "mimeType": "image/png",
+          "beforeDimensions": [
+            1024,
+            1024
+          ],
+          "afterDimensions": [
+            512,
+            512
+          ],
+          "beforeBytes": 1076937,
+          "afterBytes": 343345,
+          "rgbaMipBytesBefore": 5592405,
+          "rgbaMipBytesAfter": 1398101
+        },
+        {
+          "index": 2,
+          "mimeType": "image/png",
+          "beforeDimensions": [
+            1024,
+            1024
+          ],
+          "afterDimensions": [
+            512,
+            512
+          ],
+          "beforeBytes": 1267496,
+          "afterBytes": 275466,
+          "rgbaMipBytesBefore": 5592405,
+          "rgbaMipBytesAfter": 1398101
+        }
+      ],
+      "nonImageViewsVerified": 2,
+      "geometryAnimationSha256": "16fd18010e6ba8ff1f7a42898fd8294a8f46647c81ae530a8251a4ae5f747ebf",
+      "rgbaMipBytesBefore": 16777215,
+      "rgbaMipBytesAfter": 4194303
+    },
+    "teaGardenArch": {
+      "file": "queens-tea-garden.glb",
+      "cap": 512,
+      "originalBytes": 4241904,
+      "mobileBytes": 2284560,
+      "originalSha256": "b2c43a451a05dcf2dd66411148dbcce413f63dc742c0ce473d9b557bd371939a",
+      "mobileSha256": "83d6402853c974daa703c3c9ddd652bacab9492c4170b9b90725719c2ffaf67b",
+      "images": [
+        {
+          "index": 0,
+          "mimeType": "image/jpeg",
+          "beforeDimensions": [
+            1024,
+            1024
+          ],
+          "afterDimensions": [
+            512,
+            512
+          ],
+          "beforeBytes": 460238,
+          "afterBytes": 228518,
+          "rgbaMipBytesBefore": 5592405,
+          "rgbaMipBytesAfter": 1398101
+        },
+        {
+          "index": 1,
+          "mimeType": "image/png",
+          "beforeDimensions": [
+            1024,
+            1024
+          ],
+          "afterDimensions": [
+            512,
+            512
+          ],
+          "beforeBytes": 1076937,
+          "afterBytes": 343345,
+          "rgbaMipBytesBefore": 5592405,
+          "rgbaMipBytesAfter": 1398101
+        },
+        {
+          "index": 2,
+          "mimeType": "image/png",
+          "beforeDimensions": [
+            1024,
+            1024
+          ],
+          "afterDimensions": [
+            512,
+            512
+          ],
+          "beforeBytes": 1267496,
+          "afterBytes": 275466,
+          "rgbaMipBytesBefore": 5592405,
+          "rgbaMipBytesAfter": 1398101
+        }
+      ],
+      "nonImageViewsVerified": 2,
+      "geometryAnimationSha256": "16fd18010e6ba8ff1f7a42898fd8294a8f46647c81ae530a8251a4ae5f747ebf",
+      "rgbaMipBytesBefore": 16777215,
+      "rgbaMipBytesAfter": 4194303,
+      "aliasOf": "teaGarden"
+    },
+    "spadeSentinel": {
+      "file": "spade-sentinel.glb",
+      "cap": 512,
+      "originalBytes": 3553556,
+      "mobileBytes": 1961692,
+      "originalSha256": "f59b6f5576ee45c1ceb94bcd91a5ad11f70b6861c5bcb1f3e66ea372d14b8d71",
+      "mobileSha256": "1cb277ae689008a6e2dd4353f4bf2a09a60b542e39b59915a7fddb71f93ecc30",
+      "images": [
+        {
+          "index": 0,
+          "mimeType": "image/jpeg",
+          "beforeDimensions": [
+            1024,
+            1024
+          ],
+          "afterDimensions": [
+            512,
+            512
+          ],
+          "beforeBytes": 356726,
+          "afterBytes": 180340,
+          "rgbaMipBytesBefore": 5592405,
+          "rgbaMipBytesAfter": 1398101
+        },
+        {
+          "index": 1,
+          "mimeType": "image/png",
+          "beforeDimensions": [
+            1024,
+            1024
+          ],
+          "afterDimensions": [
+            512,
+            512
+          ],
+          "beforeBytes": 735351,
+          "afterBytes": 240646,
+          "rgbaMipBytesBefore": 5592405,
+          "rgbaMipBytesAfter": 1398101
+        },
+        {
+          "index": 2,
+          "mimeType": "image/png",
+          "beforeDimensions": [
+            1024,
+            1024
+          ],
+          "afterDimensions": [
+            512,
+            512
+          ],
+          "beforeBytes": 1170303,
+          "afterBytes": 249533,
+          "rgbaMipBytesBefore": 5592405,
+          "rgbaMipBytesAfter": 1398101
+        }
+      ],
+      "nonImageViewsVerified": 2,
+      "geometryAnimationSha256": "73bfe7044167a48631a71122a653e8e4abafdf8e6550a9a0773a6cfd4928abb1",
+      "rgbaMipBytesBefore": 16777215,
+      "rgbaMipBytesAfter": 4194303
+    },
+    "queenFar": {
+      "file": "queen-far.glb",
+      "cap": 512,
+      "originalBytes": 3965188,
+      "mobileBytes": 2549232,
+      "originalSha256": "6c7bb21cf8d19f38ed6f0f04a69a3d4a0266d56b5bbcea1dfe69f26f5e6d4330",
+      "mobileSha256": "a98332d15acd87525ece69477606bc607a145c3a078a1140cfc81230280e2288",
+      "images": [
+        {
+          "index": 0,
+          "mimeType": "image/jpeg",
+          "beforeDimensions": [
+            1024,
+            1024
+          ],
+          "afterDimensions": [
+            512,
+            512
+          ],
+          "beforeBytes": 363279,
+          "afterBytes": 198493,
+          "rgbaMipBytesBefore": 5592405,
+          "rgbaMipBytesAfter": 1398101
+        },
+        {
+          "index": 1,
+          "mimeType": "image/png",
+          "beforeDimensions": [
+            1024,
+            1024
+          ],
+          "afterDimensions": [
+            512,
+            512
+          ],
+          "beforeBytes": 961135,
+          "afterBytes": 309487,
+          "rgbaMipBytesBefore": 5592405,
+          "rgbaMipBytesAfter": 1398101
+        },
+        {
+          "index": 2,
+          "mimeType": "image/png",
+          "beforeDimensions": [
+            1024,
+            1024
+          ],
+          "afterDimensions": [
+            512,
+            512
+          ],
+          "beforeBytes": 803769,
+          "afterBytes": 204245,
+          "rgbaMipBytesBefore": 5592405,
+          "rgbaMipBytesAfter": 1398101
+        }
+      ],
+      "nonImageViewsVerified": 2,
+      "geometryAnimationSha256": "6e619a7329fc7d40e2e2663323716080eac5657c8ae7421b60eeb264cc2961e5",
+      "rgbaMipBytesBefore": 16777215,
+      "rgbaMipBytesAfter": 4194303
+    },
+    "candyCaneFence": {
+      "file": "candy-cane-fence.glb",
+      "cap": 512,
+      "originalBytes": 9618792,
+      "mobileBytes": 1864004,
+      "originalSha256": "513c8f3f78229bfd8a8c4ca6bef2a063bbbbf47d45ad5176a9c09ce0d9453d3c",
+      "mobileSha256": "d5de2408f194c3563584e8bb892f92c45098f46fbafbbbd633ca93b7d20401f8",
+      "images": [
+        {
+          "index": 0,
+          "mimeType": "image/jpeg",
+          "beforeDimensions": [
+            2048,
+            2048
+          ],
+          "afterDimensions": [
+            512,
+            512
+          ],
+          "beforeBytes": 960694,
+          "afterBytes": 237923,
+          "rgbaMipBytesBefore": 22369621,
+          "rgbaMipBytesAfter": 1398101
+        },
+        {
+          "index": 1,
+          "mimeType": "image/png",
+          "beforeDimensions": [
+            2048,
+            2048
+          ],
+          "afterDimensions": [
+            512,
+            512
+          ],
+          "beforeBytes": 1754768,
+          "afterBytes": 179227,
+          "rgbaMipBytesBefore": 22369621,
+          "rgbaMipBytesAfter": 1398101
+        },
+        {
+          "index": 2,
+          "mimeType": "image/png",
+          "beforeDimensions": [
+            2048,
+            2048
+          ],
+          "afterDimensions": [
+            512,
+            512
+          ],
+          "beforeBytes": 5748314,
+          "afterBytes": 291854,
+          "rgbaMipBytesBefore": 22369621,
+          "rgbaMipBytesAfter": 1398101
+        }
+      ],
+      "nonImageViewsVerified": 2,
+      "geometryAnimationSha256": "8e0338a674d1a58fd95a93a3723f91f845d4ccc5e353cc697b76a432967cda4e",
+      "rgbaMipBytesBefore": 67108863,
+      "rgbaMipBytesAfter": 4194303
+    },
+    "gingerbreadLighthouse": {
+      "file": "gingerbread-candy-lighthouse.glb",
+      "cap": 512,
+      "originalBytes": 14976088,
+      "mobileBytes": 6295080,
+      "originalSha256": "0bfe5f8cc97e04eb5c6f2a0e46034cc88b0f4b2d9f0e9d7d2c676e6f8515927d",
+      "mobileSha256": "3f32fc877646fa95a866924ca6ce435750df46423f80413b077ef8f7604cf6cd",
+      "images": [
+        {
+          "index": 0,
+          "mimeType": "image/jpeg",
+          "beforeDimensions": [
+            2048,
+            2048
+          ],
+          "afterDimensions": [
+            512,
+            512
+          ],
+          "beforeBytes": 1110708,
+          "afterBytes": 302606,
+          "rgbaMipBytesBefore": 22369621,
+          "rgbaMipBytesAfter": 1398101
+        },
+        {
+          "index": 1,
+          "mimeType": "image/png",
+          "beforeDimensions": [
+            2048,
+            2048
+          ],
+          "afterDimensions": [
+            512,
+            512
+          ],
+          "beforeBytes": 2430029,
+          "afterBytes": 223651,
+          "rgbaMipBytesBefore": 22369621,
+          "rgbaMipBytesAfter": 1398101
+        },
+        {
+          "index": 2,
+          "mimeType": "image/png",
+          "beforeDimensions": [
+            2048,
+            2048
+          ],
+          "afterDimensions": [
+            512,
+            512
+          ],
+          "beforeBytes": 5993085,
+          "afterBytes": 326568,
+          "rgbaMipBytesBefore": 22369621,
+          "rgbaMipBytesAfter": 1398101
+        }
+      ],
+      "nonImageViewsVerified": 2,
+      "geometryAnimationSha256": "f48e3d589a7c0517c2047b06c2cb5b65ebf3b6b778492441b178cb7946116067",
+      "rgbaMipBytesBefore": 67108863,
+      "rgbaMipBytesAfter": 4194303
+    },
+    "dragonCastle": {
+      "file": "gingerbread-dragon-castle.glb",
+      "cap": 512,
+      "originalBytes": 6775376,
+      "mobileBytes": 4591768,
+      "originalSha256": "75dbbb857f98a02185010a4305071a3fdb3c496a7cb6b1cc74c0dfe3ed96b72c",
+      "mobileSha256": "80bd24255f3d600e6f450e10c80d4e738dc79e87fe5e30e4d87b651e1583743f",
+      "images": [
+        {
+          "index": 0,
+          "mimeType": "image/jpeg",
+          "beforeDimensions": [
+            1024,
+            1024
+          ],
+          "afterDimensions": [
+            512,
+            512
+          ],
+          "beforeBytes": 675614,
+          "afterBytes": 322854,
+          "rgbaMipBytesBefore": 5592405,
+          "rgbaMipBytesAfter": 1398101
+        },
+        {
+          "index": 1,
+          "mimeType": "image/png",
+          "beforeDimensions": [
+            1024,
+            1024
+          ],
+          "afterDimensions": [
+            512,
+            512
+          ],
+          "beforeBytes": 811560,
+          "afterBytes": 232570,
+          "rgbaMipBytesBefore": 5592405,
+          "rgbaMipBytesAfter": 1398101
+        },
+        {
+          "index": 2,
+          "mimeType": "image/png",
+          "beforeDimensions": [
+            1024,
+            1024
+          ],
+          "afterDimensions": [
+            512,
+            512
+          ],
+          "beforeBytes": 1635449,
+          "afterBytes": 383600,
+          "rgbaMipBytesBefore": 5592405,
+          "rgbaMipBytesAfter": 1398101
+        }
+      ],
+      "nonImageViewsVerified": 2,
+      "geometryAnimationSha256": "d558d7f9b45170bf9cf2b6f3f27e044828f821ccb481efd72e312d9901950a52",
+      "rgbaMipBytesBefore": 16777215,
+      "rgbaMipBytesAfter": 4194303
+    }
+  },
+  "uniqueTotals": {
+    "originalBytes": 75177168,
+    "mobileBytes": 46817756,
+    "rgbaMipBytesBefore": 301989877,
+    "rgbaMipBytesAfter": 83886069
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "generator": "OpenAI image_gen",
+  "created": "2026-12-07",
+  "textures": {
+    "cardFacade": {
+      "file": "card-facade.jpg",
+      "source": "art/generated-textures/source/card-castle-facade.png",
+      "role": "storybook card-paper fa\u00e7ade",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "runtimeSize": [
+        1024,
+        1024
+      ],
+      "bytes": 435867,
+      "sha256": "0015dde8ba2719f2f307a186a066c7a2e9d045c9f942e3a9b057973638b54a19"
+    },
+    "moonlitGround": {
+      "file": "moonlit-paper-ground.jpg",
+      "source": "art/generated-textures/source/moonlit-paper-ground.png",
+      "role": "quiet slate-teal paper-clay city ground",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "runtimeSize": [
+        1024,
+        1024
+      ],
+      "bytes": 161552,
+      "sha256": "2e3235881228f9278441c1f468be05e6a5ca12cb08f35d21a6e904f915cb62e7"
+    },
+    "midnightRoad": {
+      "file": "midnight-porcelain-road.jpg",
+      "source": "art/generated-textures/source/midnight-porcelain-road.png",
+      "role": "dark porcelain road paving",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "runtimeSize": [
+        1024,
+        1024
+      ],
+      "bytes": 141295,
+      "sha256": "9a2b796f1507af0b0c93374f59fad82e3750608f47fa29bac16a456693d698df"
+    },
+    "teaMarket": {
+      "file": "teaparty-celadon-tile.jpg",
+      "source": "art/generated-textures/source/teaparty-celadon-tile.png",
+      "role": "celadon tea-party tile",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "runtimeSize": [
+        1024,
+        1024
+      ],
+      "bytes": 293121,
+      "sha256": "58309e95f9aa507930a4bc8fc6f369652a119d0589907ae5eb5f3620b9c0f309"
+    },
+    "starSky": {
+      "file": "star-sky-equirectangular.jpg",
+      "source": "Wonderland-Hustle-Cheshire-Night-Kit.zip:star-sky-equirectangular.jpg",
+      "role": "user-supplied Wonderland night/police art",
+      "mime": "image/jpeg",
+      "sourceBytes": 429706,
+      "bytes": 429706,
+      "sha256": "f7c494a3aa2d1821407d45c265f1c1eb22c0584c4db8a74b6155384c14732dd9"
+    },
+    "nightComposite": {
+      "file": "wonderland-night-composite.jpg",
+      "source": "Wonderland-Hustle-Cheshire-Night-Kit.zip:Wonderland-Night-Composite.jpg",
+      "role": "user-supplied Wonderland night/police art",
+      "mime": "image/jpeg",
+      "sourceBytes": 356972,
+      "bytes": 356972,
+      "sha256": "1cff24919309d2b7385ec3c0aa5e3479a08b0edfd25b17564923060b821bfcca"
+    },
+    "cheshireSmile": {
+      "file": "cheshire-smile-atlas.png",
+      "source": "Wonderland-Hustle-Cheshire-Night-Kit.zip:cheshire-smile-atlas.png",
+      "role": "user-supplied Wonderland night/police art",
+      "mime": "image/png",
+      "sourceBytes": 60069,
+      "bytes": 60069,
+      "sha256": "62bc6413aae2a2d2ea3b31ddaa58218deca4acca8fc1b401943e0d75b5efbcaf"
+    },
+    "cheshireBridgeAmbush": {
+      "file": "cheshire-bridge-ambush.jpg",
+      "source": "Wonderland-Hustle-Cheshire-Night-Kit.zip:Cheshire-Bridge-Ambush.png",
+      "role": "user-supplied Wonderland night/police art",
+      "mime": "image/jpeg",
+      "sourceBytes": 2985184,
+      "bytes": 428371,
+      "sha256": "4275b45a6c8e696697ef445c412ad788b5f3e1e55e469830b97f517a6af27737"
+    },
+    "cheshireBridgePursuit": {
+      "file": "cheshire-bridge-pursuit.jpg",
+      "source": "Wonderland-Hustle-Cheshire-Night-Kit.zip:Cheshire-Bridge-Pursuit.png",
+      "role": "user-supplied Wonderland night/police art",
+      "mime": "image/jpeg",
+      "sourceBytes": 2958613,
+      "bytes": 411034,
+      "sha256": "b7b2408209e68a20230f3a05a20e0940ecb3b02753f228d6e0d5c4aad998b859"
+    },
+    "cheshireOfficer": {
+      "file": "cheshire-officer-atlas.png",
+      "source": "Wonderland-Hustle-Cheshire-Bureau-Sprites.zip:cheshire-officer-atlas.png",
+      "role": "user-supplied Wonderland night/police art",
+      "mime": "image/png",
+      "sourceBytes": 321453,
+      "bytes": 321453,
+      "sha256": "c01ed50bc380a692608598756339170030e7da60df858bbc4112737efa8b360d"
+    },
+    "cheshireCruiser": {
+      "file": "cheshire-cruiser-atlas.png",
+      "source": "Wonderland-Hustle-Cheshire-Bureau-Sprites.zip:cheshire-cruiser-atlas.png",
+      "role": "user-supplied Wonderland night/police art",
+      "mime": "image/png",
+      "sourceBytes": 365236,
+      "bytes": 365236,
+      "sha256": "60c0146b991f55270f7007cae36a677135f3cf50c57b97340372235fdda5262c"
+    },
+    "regalSigns": {
+      "file": "regal-sign-frames.png",
+      "role": "four generated transparent ornamental sign frames",
+      "source": "art/royal-menu/source/",
+      "runtimeSize": [
+        1536,
+        768
+      ],
+      "bytes": 1534633,
+      "sha256": "23c01805b89a86e82821f4244d5a75c853ecb639957f76975e12590b0300165e"
+    },
+    "regalPorcelain": {
+      "file": "regal-porcelain.jpg",
+      "role": "warm ivory crazed porcelain and gold card inlay",
+      "source": "art/royal-menu/source/",
+      "runtimeSize": [
+        1024,
+        1024
+      ],
+      "bytes": 223835,
+      "sha256": "9e036e0d8e31477e75883ad4591cd3d10153515d0945b56e232e5354c6efde99"
+    },
+    "regalPaving": {
+      "file": "regal-paving.jpg",
+      "role": "dark plum glazed paving with antique brass joints",
+      "source": "art/royal-menu/source/",
+      "runtimeSize": [
+        1024,
+        1024
+      ],
+      "bytes": 184284,
+      "sha256": "6b62bc9bbff64e0d433fbfa61526bc525fe1b70ecdb91cefb1e49b8562761731"
+    }
+  },
+  "supplyNotes": "User-supplied Cheshire police/night art; no external generation or credit spend."
+}

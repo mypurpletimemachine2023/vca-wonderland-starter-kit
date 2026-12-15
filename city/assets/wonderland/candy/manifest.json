@@ -1,0 +1,1076 @@
+{
+  "atlas": "candy-walk-atlas.png",
+  "width": 1024,
+  "height": 1024,
+  "columns": 4,
+  "rows": 4,
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "fps": 6,
+  "footBaseline": 240,
+  "pivot": [
+    0.5,
+    0.9375
+  ],
+  "trimPolicy": "Equal source cells; alpha>192 bounds expanded3px for layout only; row-shared scale fits max218px; full cell pixels/alpha retained with LANCZOS resize. No matte, alpha thresholding or background painting.",
+  "filtering": "linear; no mipmaps recommended for atlas; alphaTest0.28 rejects low-alpha residual noise",
+  "collisionPolicy": "Keep collision independent of sprite padding and stride. No gameplay colliders generated.",
+  "source": {
+    "file": "exec-14f4af16-ca94-4108-ab90-bd439c7e7010.png",
+    "draftFile": "exec-acd06184-5650-4289-ba90-37d8c53a5406.png",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "4f9f6a340aaf30f2a5565206e67ce40478b3f7970e010dc0bf9d090eebb4ed97",
+    "draftSha256": "40cedd45e17018c30303d4225ab4b738ea5644b530c1d67e767b4dd62a0868e6",
+    "cellBoundaries": [
+      0,
+      314,
+      627,
+      940,
+      1254
+    ],
+    "provenance": "Generated through built-in imagegen tool for this project; no independent license claim.",
+    "promptSummary": "Original4x4 candy cast with consistent four walking poses per character on transparent background. Cleanup generation removed haze and added padding.",
+    "limitations": "AI keyposes approximate a four-frame walk, not a perfect hand-drawn cycle; residual faint alpha is preserved."
+  },
+  "sourceAlpha": {
+    "pixels": 1572516,
+    "zero": 963528,
+    "fullyOpaque": 1582,
+    "partial": 607406,
+    "lowResidual1to71": 216447,
+    "coreAbove192": 380178,
+    "zeroFraction": 0.612730172538785,
+    "alphaMin": 0,
+    "alphaMax": 255
+  },
+  "atlasAlpha": {
+    "pixels": 1048576,
+    "zero": 603193,
+    "fullyOpaque": 2555,
+    "partial": 442828,
+    "lowResidual1to71": 156457,
+    "coreAbove192": 279077,
+    "zeroFraction": 0.5752496719360352,
+    "alphaMin": 0,
+    "alphaMax": 255
+  },
+  "characters": [
+    {
+      "id": "gumdrop-courier",
+      "row": 0,
+      "facing": "three-quarter right",
+      "animation": "walk",
+      "fps": 6,
+      "loop": true,
+      "strip": "gumdrop-courier-walk-strip.png",
+      "frameIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sharedScale": 0.8582677165354331,
+      "frames": [
+        {
+          "index": 0,
+          "column": 0,
+          "file": "gumdrop-courier-walk-00.png",
+          "atlasRect": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "sourceCell": [
+            0,
+            0,
+            314,
+            314
+          ],
+          "sourceCoreBoundsAbove192": [
+            66,
+            43,
+            255,
+            288
+          ],
+          "sourceLayoutBoundsExpanded3": [
+            63,
+            40,
+            258,
+            291
+          ],
+          "normalizedCoreBoundsAbove192": [
+            48,
+            28,
+            209,
+            238
+          ],
+          "normalizedVisibleBoundsAbove71": [
+            47,
+            27,
+            210,
+            238
+          ],
+          "placement": [
+            -9,
+            -9,
+            269,
+            269
+          ],
+          "scale": 0.8582677165354331,
+          "alpha": {
+            "pixels": 65536,
+            "zero": 38500,
+            "fullyOpaque": 121,
+            "partial": 26915,
+            "lowResidual1to71": 7102,
+            "coreAbove192": 19391,
+            "zeroFraction": 0.58746337890625,
+            "alphaMin": 0,
+            "alphaMax": 255
+          }
+        },
+        {
+          "index": 1,
+          "column": 1,
+          "file": "gumdrop-courier-walk-01.png",
+          "atlasRect": [
+            256,
+            0,
+            256,
+            256
+          ],
+          "sourceCell": [
+            314,
+            0,
+            627,
+            314
+          ],
+          "sourceCoreBoundsAbove192": [
+            69,
+            41,
+            251,
+            289
+          ],
+          "sourceLayoutBoundsExpanded3": [
+            66,
+            38,
+            254,
+            292
+          ],
+          "normalizedCoreBoundsAbove192": [
+            50,
+            25,
+            206,
+            237
+          ],
+          "normalizedVisibleBoundsAbove71": [
+            49,
+            25,
+            207,
+            238
+          ],
+          "placement": [
+            -10,
+            -10,
+            269,
+            269
+          ],
+          "scale": 0.8582677165354331,
+          "alpha": {
+            "pixels": 65536,
+            "zero": 40020,
+            "fullyOpaque": 104,
+            "partial": 25412,
+            "lowResidual1to71": 7352,
+            "coreAbove192": 17688,
+            "zeroFraction": 0.61065673828125,
+            "alphaMin": 0,
+            "alphaMax": 255
+          }
+        },
+        {
+          "index": 2,
+          "column": 2,
+          "file": "gumdrop-courier-walk-02.png",
+          "atlasRect": [
+            512,
+            0,
+            256,
+            256
+          ],
+          "sourceCell": [
+            627,
+            0,
+            940,
+            314
+          ],
+          "sourceCoreBoundsAbove192": [
+            63,
+            42,
+            246,
+            288
+          ],
+          "sourceLayoutBoundsExpanded3": [
+            60,
+            39,
+            249,
+            291
+          ],
+          "normalizedCoreBoundsAbove192": [
+            49,
+            27,
+            207,
+            237
+          ],
+          "normalizedVisibleBoundsAbove71": [
+            48,
+            26,
+            207,
+            238
+          ],
+          "placement": [
+            -5,
+            -9,
+            269,
+            269
+          ],
+          "scale": 0.8582677165354331,
+          "alpha": {
+            "pixels": 65536,
+            "zero": 38810,
+            "fullyOpaque": 132,
+            "partial": 26594,
+            "lowResidual1to71": 7189,
+            "coreAbove192": 19000,
+            "zeroFraction": 0.592193603515625,
+            "alphaMin": 0,
+            "alphaMax": 255
+          }
+        },
+        {
+          "index": 3,
+          "column": 3,
+          "file": "gumdrop-courier-walk-03.png",
+          "atlasRect": [
+            768,
+            0,
+            256,
+            256
+          ],
+          "sourceCell": [
+            940,
+            0,
+            1254,
+            314
+          ],
+          "sourceCoreBoundsAbove192": [
+            67,
+            43,
+            253,
+            289
+          ],
+          "sourceLayoutBoundsExpanded3": [
+            64,
+            40,
+            256,
+            292
+          ],
+          "normalizedCoreBoundsAbove192": [
+            49,
+            27,
+            208,
+            237
+          ],
+          "normalizedVisibleBoundsAbove71": [
+            48,
+            27,
+            209,
+            238
+          ],
+          "placement": [
+            -9,
+            -10,
+            269,
+            269
+          ],
+          "scale": 0.8582677165354331,
+          "alpha": {
+            "pixels": 65536,
+            "zero": 39635,
+            "fullyOpaque": 119,
+            "partial": 25782,
+            "lowResidual1to71": 7025,
+            "coreAbove192": 18362,
+            "zeroFraction": 0.6047821044921875,
+            "alphaMin": 0,
+            "alphaMax": 255
+          }
+        }
+      ]
+    },
+    {
+      "id": "marshmallow-dandy",
+      "row": 1,
+      "facing": "three-quarter right",
+      "animation": "walk",
+      "fps": 6,
+      "loop": true,
+      "strip": "marshmallow-dandy-walk-strip.png",
+      "frameIndices": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "sharedScale": 0.8482490272373541,
+      "frames": [
+        {
+          "index": 4,
+          "column": 0,
+          "file": "marshmallow-dandy-walk-00.png",
+          "atlasRect": [
+            0,
+            256,
+            256,
+            256
+          ],
+          "sourceCell": [
+            0,
+            314,
+            314,
+            627
+          ],
+          "sourceCoreBoundsAbove192": [
+            70,
+            27,
+            263,
+            278
+          ],
+          "sourceLayoutBoundsExpanded3": [
+            67,
+            24,
+            266,
+            281
+          ],
+          "normalizedCoreBoundsAbove192": [
+            46,
+            24,
+            209,
+            238
+          ],
+          "normalizedVisibleBoundsAbove71": [
+            45,
+            23,
+            210,
+            238
+          ],
+          "placement": [
+            -13,
+            1,
+            266,
+            266
+          ],
+          "scale": 0.8482490272373541,
+          "alpha": {
+            "pixels": 65536,
+            "zero": 36216,
+            "fullyOpaque": 205,
+            "partial": 29115,
+            "lowResidual1to71": 8047,
+            "coreAbove192": 20675,
+            "zeroFraction": 0.5526123046875,
+            "alphaMin": 0,
+            "alphaMax": 255
+          }
+        },
+        {
+          "index": 5,
+          "column": 1,
+          "file": "marshmallow-dandy-walk-01.png",
+          "atlasRect": [
+            256,
+            256,
+            256,
+            256
+          ],
+          "sourceCell": [
+            314,
+            314,
+            627,
+            627
+          ],
+          "sourceCoreBoundsAbove192": [
+            88,
+            27,
+            251,
+            278
+          ],
+          "sourceLayoutBoundsExpanded3": [
+            85,
+            24,
+            254,
+            281
+          ],
+          "normalizedCoreBoundsAbove192": [
+            59,
+            24,
+            197,
+            238
+          ],
+          "normalizedVisibleBoundsAbove71": [
+            58,
+            23,
+            198,
+            238
+          ],
+          "placement": [
+            -16,
+            1,
+            266,
+            266
+          ],
+          "scale": 0.8482490272373541,
+          "alpha": {
+            "pixels": 65536,
+            "zero": 37942,
+            "fullyOpaque": 173,
+            "partial": 27421,
+            "lowResidual1to71": 9201,
+            "coreAbove192": 17912,
+            "zeroFraction": 0.578948974609375,
+            "alphaMin": 0,
+            "alphaMax": 255
+          }
+        },
+        {
+          "index": 6,
+          "column": 2,
+          "file": "marshmallow-dandy-walk-02.png",
+          "atlasRect": [
+            512,
+            256,
+            256,
+            256
+          ],
+          "sourceCell": [
+            627,
+            314,
+            940,
+            627
+          ],
+          "sourceCoreBoundsAbove192": [
+            79,
+            27,
+            249,
+            278
+          ],
+          "sourceLayoutBoundsExpanded3": [
+            76,
+            24,
+            252,
+            281
+          ],
+          "normalizedCoreBoundsAbove192": [
+            56,
+            24,
+            201,
+            237
+          ],
+          "normalizedVisibleBoundsAbove71": [
+            55,
+            23,
+            201,
+            238
+          ],
+          "placement": [
+            -11,
+            1,
+            266,
+            266
+          ],
+          "scale": 0.8482490272373541,
+          "alpha": {
+            "pixels": 65536,
+            "zero": 36816,
+            "fullyOpaque": 182,
+            "partial": 28538,
+            "lowResidual1to71": 9095,
+            "coreAbove192": 19103,
+            "zeroFraction": 0.561767578125,
+            "alphaMin": 0,
+            "alphaMax": 255
+          }
+        },
+        {
+          "index": 7,
+          "column": 3,
+          "file": "marshmallow-dandy-walk-03.png",
+          "atlasRect": [
+            768,
+            256,
+            256,
+            256
+          ],
+          "sourceCell": [
+            940,
+            314,
+            1254,
+            627
+          ],
+          "sourceCoreBoundsAbove192": [
+            82,
+            27,
+            253,
+            278
+          ],
+          "sourceLayoutBoundsExpanded3": [
+            79,
+            24,
+            256,
+            281
+          ],
+          "normalizedCoreBoundsAbove192": [
+            56,
+            24,
+            201,
+            237
+          ],
+          "normalizedVisibleBoundsAbove71": [
+            55,
+            23,
+            201,
+            238
+          ],
+          "placement": [
+            -14,
+            1,
+            266,
+            266
+          ],
+          "scale": 0.8482490272373541,
+          "alpha": {
+            "pixels": 65536,
+            "zero": 38913,
+            "fullyOpaque": 180,
+            "partial": 26443,
+            "lowResidual1to71": 7961,
+            "coreAbove192": 18146,
+            "zeroFraction": 0.5937652587890625,
+            "alphaMin": 0,
+            "alphaMax": 255
+          }
+        }
+      ]
+    },
+    {
+      "id": "peppermint-lady",
+      "row": 2,
+      "facing": "three-quarter right",
+      "animation": "walk",
+      "fps": 6,
+      "loop": true,
+      "strip": "peppermint-lady-walk-strip.png",
+      "frameIndices": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "sharedScale": 0.8352490421455939,
+      "frames": [
+        {
+          "index": 8,
+          "column": 0,
+          "file": "peppermint-lady-walk-00.png",
+          "atlasRect": [
+            0,
+            512,
+            256,
+            256
+          ],
+          "sourceCell": [
+            0,
+            627,
+            314,
+            940
+          ],
+          "sourceCoreBoundsAbove192": [
+            82,
+            31,
+            243,
+            285
+          ],
+          "sourceLayoutBoundsExpanded3": [
+            79,
+            28,
+            246,
+            288
+          ],
+          "normalizedCoreBoundsAbove192": [
+            60,
+            26,
+            195,
+            238
+          ],
+          "normalizedVisibleBoundsAbove71": [
+            60,
+            25,
+            195,
+            238
+          ],
+          "placement": [
+            -8,
+            0,
+            262,
+            261
+          ],
+          "scale": 0.8352490421455939,
+          "alpha": {
+            "pixels": 65536,
+            "zero": 38506,
+            "fullyOpaque": 169,
+            "partial": 26861,
+            "lowResidual1to71": 9156,
+            "coreAbove192": 17230,
+            "zeroFraction": 0.587554931640625,
+            "alphaMin": 0,
+            "alphaMax": 255
+          }
+        },
+        {
+          "index": 9,
+          "column": 1,
+          "file": "peppermint-lady-walk-01.png",
+          "atlasRect": [
+            256,
+            512,
+            256,
+            256
+          ],
+          "sourceCell": [
+            314,
+            627,
+            627,
+            940
+          ],
+          "sourceCoreBoundsAbove192": [
+            89,
+            31,
+            245,
+            286
+          ],
+          "sourceLayoutBoundsExpanded3": [
+            86,
+            28,
+            248,
+            289
+          ],
+          "normalizedCoreBoundsAbove192": [
+            63,
+            25,
+            193,
+            237
+          ],
+          "normalizedVisibleBoundsAbove71": [
+            62,
+            24,
+            194,
+            238
+          ],
+          "placement": [
+            -11,
+            -1,
+            261,
+            261
+          ],
+          "scale": 0.8352490421455939,
+          "alpha": {
+            "pixels": 65536,
+            "zero": 39123,
+            "fullyOpaque": 155,
+            "partial": 26258,
+            "lowResidual1to71": 9863,
+            "coreAbove192": 15973,
+            "zeroFraction": 0.5969696044921875,
+            "alphaMin": 0,
+            "alphaMax": 255
+          }
+        },
+        {
+          "index": 10,
+          "column": 2,
+          "file": "peppermint-lady-walk-02.png",
+          "atlasRect": [
+            512,
+            512,
+            256,
+            256
+          ],
+          "sourceCell": [
+            627,
+            627,
+            940,
+            940
+          ],
+          "sourceCoreBoundsAbove192": [
+            88,
+            31,
+            244,
+            285
+          ],
+          "sourceLayoutBoundsExpanded3": [
+            85,
+            28,
+            247,
+            288
+          ],
+          "normalizedCoreBoundsAbove192": [
+            64,
+            26,
+            193,
+            238
+          ],
+          "normalizedVisibleBoundsAbove71": [
+            63,
+            25,
+            194,
+            239
+          ],
+          "placement": [
+            -10,
+            0,
+            261,
+            261
+          ],
+          "scale": 0.8352490421455939,
+          "alpha": {
+            "pixels": 65536,
+            "zero": 39280,
+            "fullyOpaque": 175,
+            "partial": 26081,
+            "lowResidual1to71": 8864,
+            "coreAbove192": 16754,
+            "zeroFraction": 0.599365234375,
+            "alphaMin": 0,
+            "alphaMax": 255
+          }
+        },
+        {
+          "index": 11,
+          "column": 3,
+          "file": "peppermint-lady-walk-03.png",
+          "atlasRect": [
+            768,
+            512,
+            256,
+            256
+          ],
+          "sourceCell": [
+            940,
+            627,
+            1254,
+            940
+          ],
+          "sourceCoreBoundsAbove192": [
+            91,
+            31,
+            248,
+            286
+          ],
+          "sourceLayoutBoundsExpanded3": [
+            88,
+            28,
+            251,
+            289
+          ],
+          "normalizedCoreBoundsAbove192": [
+            63,
+            25,
+            194,
+            237
+          ],
+          "normalizedVisibleBoundsAbove71": [
+            62,
+            25,
+            194,
+            238
+          ],
+          "placement": [
+            -13,
+            -1,
+            262,
+            261
+          ],
+          "scale": 0.8352490421455939,
+          "alpha": {
+            "pixels": 65536,
+            "zero": 40637,
+            "fullyOpaque": 183,
+            "partial": 24716,
+            "lowResidual1to71": 8437,
+            "coreAbove192": 15859,
+            "zeroFraction": 0.6200714111328125,
+            "alphaMin": 0,
+            "alphaMax": 255
+          }
+        }
+      ]
+    },
+    {
+      "id": "licorice-imp",
+      "row": 3,
+      "facing": "three-quarter right",
+      "animation": "walk",
+      "fps": 6,
+      "loop": true,
+      "strip": "licorice-imp-walk-strip.png",
+      "frameIndices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "sharedScale": 0.8934426229508197,
+      "frames": [
+        {
+          "index": 12,
+          "column": 0,
+          "file": "licorice-imp-walk-00.png",
+          "atlasRect": [
+            0,
+            768,
+            256,
+            256
+          ],
+          "sourceCell": [
+            0,
+            940,
+            314,
+            1254
+          ],
+          "sourceCoreBoundsAbove192": [
+            77,
+            38,
+            245,
+            276
+          ],
+          "sourceLayoutBoundsExpanded3": [
+            74,
+            35,
+            248,
+            279
+          ],
+          "normalizedCoreBoundsAbove192": [
+            53,
+            24,
+            204,
+            237
+          ],
+          "normalizedVisibleBoundsAbove71": [
+            52,
+            23,
+            204,
+            238
+          ],
+          "placement": [
+            -16,
+            -10,
+            281,
+            281
+          ],
+          "scale": 0.8934426229508197,
+          "alpha": {
+            "pixels": 65536,
+            "zero": 34039,
+            "fullyOpaque": 193,
+            "partial": 31304,
+            "lowResidual1to71": 14279,
+            "coreAbove192": 16363,
+            "zeroFraction": 0.5193939208984375,
+            "alphaMin": 0,
+            "alphaMax": 255
+          }
+        },
+        {
+          "index": 13,
+          "column": 1,
+          "file": "licorice-imp-walk-01.png",
+          "atlasRect": [
+            256,
+            768,
+            256,
+            256
+          ],
+          "sourceCell": [
+            314,
+            940,
+            627,
+            1254
+          ],
+          "sourceCoreBoundsAbove192": [
+            80,
+            38,
+            245,
+            276
+          ],
+          "sourceLayoutBoundsExpanded3": [
+            77,
+            35,
+            248,
+            279
+          ],
+          "normalizedCoreBoundsAbove192": [
+            55,
+            24,
+            202,
+            237
+          ],
+          "normalizedVisibleBoundsAbove71": [
+            54,
+            23,
+            202,
+            238
+          ],
+          "placement": [
+            -17,
+            -10,
+            280,
+            281
+          ],
+          "scale": 0.8934426229508197,
+          "alpha": {
+            "pixels": 65536,
+            "zero": 33882,
+            "fullyOpaque": 158,
+            "partial": 31496,
+            "lowResidual1to71": 16071,
+            "coreAbove192": 14855,
+            "zeroFraction": 0.516998291015625,
+            "alphaMin": 0,
+            "alphaMax": 255
+          }
+        },
+        {
+          "index": 14,
+          "column": 2,
+          "file": "licorice-imp-walk-02.png",
+          "atlasRect": [
+            512,
+            768,
+            256,
+            256
+          ],
+          "sourceCell": [
+            627,
+            940,
+            940,
+            1254
+          ],
+          "sourceCoreBoundsAbove192": [
+            72,
+            39,
+            244,
+            276
+          ],
+          "sourceLayoutBoundsExpanded3": [
+            69,
+            36,
+            247,
+            279
+          ],
+          "normalizedCoreBoundsAbove192": [
+            51,
+            25,
+            205,
+            237
+          ],
+          "normalizedVisibleBoundsAbove71": [
+            51,
+            24,
+            206,
+            238
+          ],
+          "placement": [
+            -13,
+            -10,
+            280,
+            281
+          ],
+          "scale": 0.8934426229508197,
+          "alpha": {
+            "pixels": 65536,
+            "zero": 36190,
+            "fullyOpaque": 133,
+            "partial": 29213,
+            "lowResidual1to71": 12142,
+            "coreAbove192": 16362,
+            "zeroFraction": 0.552215576171875,
+            "alphaMin": 0,
+            "alphaMax": 255
+          }
+        },
+        {
+          "index": 15,
+          "column": 3,
+          "file": "licorice-imp-walk-03.png",
+          "atlasRect": [
+            768,
+            768,
+            256,
+            256
+          ],
+          "sourceCell": [
+            940,
+            940,
+            1254,
+            1254
+          ],
+          "sourceCoreBoundsAbove192": [
+            81,
+            39,
+            248,
+            277
+          ],
+          "sourceLayoutBoundsExpanded3": [
+            78,
+            36,
+            251,
+            280
+          ],
+          "normalizedCoreBoundsAbove192": [
+            54,
+            24,
+            203,
+            236
+          ],
+          "normalizedVisibleBoundsAbove71": [
+            53,
+            23,
+            204,
+            237
+          ],
+          "placement": [
+            -19,
+            -11,
+            281,
+            281
+          ],
+          "scale": 0.8934426229508197,
+          "alpha": {
+            "pixels": 65536,
+            "zero": 34684,
+            "fullyOpaque": 173,
+            "partial": 30679,
+            "lowResidual1to71": 14673,
+            "coreAbove192": 15404,
+            "zeroFraction": 0.52923583984375,
+            "alphaMin": 0,
+            "alphaMax": 255
+          }
+        }
+      ]
+    }
+  ]
+}

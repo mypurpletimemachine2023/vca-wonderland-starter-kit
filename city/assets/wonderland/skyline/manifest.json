@@ -1,0 +1,65 @@
+{
+  "provenance": "Original code-authored vector artwork created for Wonderland Hustle; no external imagery or copied building assets. SVG sources editable. No generated-image service used.",
+  "rasterizer": "Local Chromium through installed Playwright; transparent PNG screenshot at1x; no additional dependency installed.",
+  "sourceDimensions": [
+    4096,
+    1024
+  ],
+  "dimensions": [
+    2048,
+    512
+  ],
+  "rendering": "sRGB; straight alpha; horizontal repeat; far/mid/near ordering. Top is transparent, bottom silhouette filled to512. Disable mipmaps for the stated decoded-memory budget.",
+  "layers": {
+    "far": {
+      "sourceFile": "art/skyline/far.svg",
+      "runtimeFile": "far.png",
+      "sourceSha256": "0895bd391443446d9b5020cc7c7316c3eec55d7218d28e24608ba3d59f7cff75",
+      "runtimeSha256": "8a4d58df3ec8f66a7eea692afac9adbdc19f9a0f0760d283224e3cf21c7b89b9",
+      "runtimeBytes": 20549,
+      "width": 2048,
+      "height": 512,
+      "estimatedDecodedBytesWithoutMipmaps": 4194304,
+      "mode": "RGBA",
+      "silhouetteColor": "#26324b",
+      "baseline": 390.0,
+      "matchingHorizontalEdges": true,
+      "topRowTransparent": true,
+      "bottomRowOpaque": true
+    },
+    "mid": {
+      "sourceFile": "art/skyline/mid.svg",
+      "runtimeFile": "mid.png",
+      "sourceSha256": "294484f59dbef21c304019ba6d4371e0b1f899c907488117661c809577eb7d90",
+      "runtimeSha256": "1ca4d57eed14ddf848687a84ac787b43d27e9a955a404b2b9472bcb71e4ca42c",
+      "runtimeBytes": 18474,
+      "width": 2048,
+      "height": 512,
+      "estimatedDecodedBytesWithoutMipmaps": 4194304,
+      "mode": "RGBA",
+      "silhouetteColor": "#182339",
+      "baseline": 425.0,
+      "matchingHorizontalEdges": true,
+      "topRowTransparent": true,
+      "bottomRowOpaque": true
+    },
+    "near": {
+      "sourceFile": "art/skyline/near.svg",
+      "runtimeFile": "near.png",
+      "sourceSha256": "c2efebc6af718bd9008897c9a6b5fc1797b25e76e6751e04f32582fb17ba61fa",
+      "runtimeSha256": "55c2f19c73a479ead4e9ea1ed1bc96ebfd9046a6283df0217a1361af6c511e98",
+      "runtimeBytes": 16453,
+      "width": 2048,
+      "height": 512,
+      "estimatedDecodedBytesWithoutMipmaps": 4194304,
+      "mode": "RGBA",
+      "silhouetteColor": "#111b2c",
+      "baseline": 462.5,
+      "matchingHorizontalEdges": true,
+      "topRowTransparent": true,
+      "bottomRowOpaque": true
+    }
+  },
+  "combinedRuntimeBytes": 55476,
+  "combinedEstimatedDecodedBytesWithoutMipmaps": 12582912
+}

@@ -1,0 +1,17 @@
+#panel .chapters{display:flex!important;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center;width:min(94vw,660px);margin:auto}
+#panel .chapters button,#toys button,#fury{font: bold clamp(12px,1.5vw,17px) Georgia,serif;color:#ffe8a7;background:linear-gradient(#901222,#430712);border:3px double #e5b951;border-radius:5px;min-height:42px;padding:8px 14px;box-shadow:0 3px 12px #000a;text-shadow:0 2px #000;letter-spacing:.035em;cursor:pointer}
+#panel .chapters button{flex:1 1 auto;width:auto;white-space:nowrap}
+#panel .chapters #engine{background:repeating-linear-gradient(120deg,#191311 0 6px,#d99e38 6px 12px) left/12px 100% no-repeat,linear-gradient(#ffed9d,#ce872b);color:#1f0b09;text-shadow:none;padding-left:23px}
+#panel .chapters button:disabled{opacity:.6}
+#toys{position:fixed;z-index:11;bottom:4%;left:50%;transform:translateX(-50%);white-space:nowrap}
+#toys button{background:linear-gradient(#321418,#0e090a);touch-action:none}
+#fury{position:fixed;pointer-events:none;top:20%;left:50%;transform:translateX(-50%);z-index:10;padding:5px 14px 5px 5px}
+#fury img{width:55px;vertical-align:middle;margin-right:10px}
+#toys[hidden],#toys [hidden],#panel .chapters [hidden],#fury[hidden]{display:none!important}
+@media(max-height:540px),(max-width:600px){#toys button,#panel .chapters button{padding:5px 7px;font-size:12px;min-height:36px}#toys{bottom:2%}#fury{top:25%;width:max-content}#fury img{width:35px}}
+#panel .chapters{width:100%!important;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))}#panel .chapters button{width:100%!important;min-width:0;font-size:clamp(11px,1.2vw,15px);padding-inline:3px}#panel .chapters #story:has(+[hidden]){grid-column:1/-1}#panel .chapters #engine{padding-left:13px;font-size:clamp(10px,1.15vw,15px)}
+
+#toyShoot[data-candy]::before{content:"";display:inline-block;vertical-align:middle;width:28px;height:28px;margin-right:5px;background:center/contain no-repeat url(rocket.svg)}
+#toyShoot[data-candy=bear]::before{background-image:url(bear.svg)}
+#toyShoot[data-candy]{background:linear-gradient(#b72951,#60122f);min-height:46px}
+@media(pointer:coarse){#toys:has([data-candy]){left:auto;right:2%;transform:none;bottom:calc(92px + env(safe-area-inset-bottom))}#toys button{min-height:46px}}

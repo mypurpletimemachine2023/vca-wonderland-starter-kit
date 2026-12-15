@@ -1,0 +1,82 @@
+{
+  "generator": "OpenAI built-in image_gen",
+  "date": "2026-12-09",
+  "purpose": "Menu-only key art; transparent title and four sign frames; generated base-color surface tiles. Existing Meshy model maps retained.",
+  "assets": {
+    "menu-keyart.png": {
+      "source": "art/royal-menu/source/menu-keyart.png",
+      "runtime": "dist/assets/wonderland/royal/menu-keyart.jpg",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "runtimeSize": [
+        1440,
+        810
+      ],
+      "bytes": 446584,
+      "sha256": "c6d7ef8488f9b82317168e657e4709c63d1268219fbf6b595e18f50f9fd0ed21",
+      "alpha": false
+    },
+    "title-logo.png": {
+      "source": "art/royal-menu/source/title-logo.png",
+      "runtime": "dist/assets/wonderland/royal/title-logo.png",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "runtimeSize": [
+        1024,
+        341
+      ],
+      "bytes": 569737,
+      "sha256": "20f45283fdf6113c0c8399860df7d75395c1613d2ec3f104cd0af55d7d613983",
+      "alpha": true
+    },
+    "sign-frames.png": {
+      "source": "art/royal-menu/source/sign-frames.png",
+      "runtime": "dist/assets/wonderland/textures/regal-sign-frames.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "runtimeSize": [
+        1536,
+        768
+      ],
+      "bytes": 1534633,
+      "sha256": "23c01805b89a86e82821f4244d5a75c853ecb639957f76975e12590b0300165e",
+      "alpha": true
+    },
+    "regal-porcelain.png": {
+      "source": "art/royal-menu/source/regal-porcelain.png",
+      "runtime": "dist/assets/wonderland/textures/regal-porcelain.jpg",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "runtimeSize": [
+        1024,
+        1024
+      ],
+      "bytes": 223835,
+      "sha256": "9e036e0d8e31477e75883ad4591cd3d10153515d0945b56e232e5354c6efde99",
+      "alpha": false
+    },
+    "regal-paving.png": {
+      "source": "art/royal-menu/source/regal-paving.png",
+      "runtime": "dist/assets/wonderland/textures/regal-paving.jpg",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "runtimeSize": [
+        1024,
+        1024
+      ],
+      "bytes": 184284,
+      "sha256": "6b62bc9bbff64e0d433fbfa61526bc525fe1b70ecdb91cefb1e49b8562761731",
+      "alpha": false
+    }
+  }
+}

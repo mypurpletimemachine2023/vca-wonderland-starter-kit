@@ -1,0 +1,92 @@
+[
+  {
+    "name": "01-hovercar.png",
+    "description": "Original Wonderland Meshy preparation artwork. The specific upload used for each exported GLB is not recorded.",
+    "sha256": "d4ab7f08efe2a7542c6af2b7471aebdc67c593279a878c3d36f4efb2e0d8d7d4"
+  },
+  {
+    "name": "02-alice.png",
+    "description": "Original Wonderland Meshy preparation artwork. The specific upload used for each exported GLB is not recorded.",
+    "sha256": "84934331c2b46cc9a5ad5a7ccfb1d6ccfeb8b46a715e0e8c6f90443a2d82021e"
+  },
+  {
+    "name": "03-white-rabbit.png",
+    "description": "Original Wonderland Meshy preparation artwork. The specific upload used for each exported GLB is not recorded.",
+    "sha256": "9626e48b1a20b909f435e3d104ab9461941cf1ecf12645ec01bd01fc9acbafc6"
+  },
+  {
+    "name": "04-card-guard.png",
+    "description": "Original Wonderland Meshy preparation artwork. The specific upload used for each exported GLB is not recorded.",
+    "sha256": "e869911fe8bb078d383598ec731226e89e299057bc77362f3740a975933d7c27"
+  },
+  {
+    "name": "05-tea-vendor.png",
+    "description": "Original Wonderland Meshy preparation artwork. The specific upload used for each exported GLB is not recorded.",
+    "sha256": "ef71340d1fff8e9652bad24387f5c8ddff84cbde84a570a1dc9b5f373b4d6d34"
+  },
+  {
+    "name": "06-wonderland-citizen.png",
+    "description": "Original Wonderland Meshy preparation artwork. The specific upload used for each exported GLB is not recorded.",
+    "sha256": "e48176d25a8bab3aca8e26cb25df19f1fae562f4181223f65c378c6ce6bca4d0"
+  },
+  {
+    "name": "07-vault-heart.png",
+    "description": "Original Wonderland Meshy preparation artwork. The specific upload used for each exported GLB is not recorded.",
+    "sha256": "355ba7908c0188bcb1b03a3d29fbd9a161163283faa35d4d94d0f32e1d24d1a6"
+  },
+  {
+    "name": "08-tea-cart.png",
+    "description": "Original Wonderland Meshy preparation artwork. The specific upload used for each exported GLB is not recorded.",
+    "sha256": "d788aeb48291689e71c15fb4af4e9539950e2eee282d86dc1a73c28dd0804464"
+  },
+  {
+    "name": "09-rose-crates.png",
+    "description": "Original Wonderland Meshy preparation artwork. The specific upload used for each exported GLB is not recorded.",
+    "sha256": "e47f5f6a2b9c014b6d15b5ae357adaeb778cc41b5ed358903d6eb2468f104f56"
+  },
+  {
+    "name": "10-card-barricade.png",
+    "description": "Original Wonderland Meshy preparation artwork. The specific upload used for each exported GLB is not recorded.",
+    "sha256": "56e9030716c5ec88c4afc261df4e1a13171161e490fa5ec6c3502727c9a50deb"
+  },
+  {
+    "name": "11-croquet-arch.png",
+    "description": "Original Wonderland Meshy preparation artwork. The specific upload used for each exported GLB is not recorded.",
+    "sha256": "483a90f36237418a618918572ea6b2abb1a43ead92aab209927b0d73fc463fad"
+  },
+  {
+    "name": "12-cheshire-keyhole.png",
+    "description": "Original Wonderland Meshy preparation artwork. The specific upload used for each exported GLB is not recorded.",
+    "sha256": "bd970b04cc674c5b83f9c7d80c04dc05e10eb2324d74e2fd62e1523b51c0fcdd"
+  },
+  {
+    "name": "Meshy_AI_Patchwork_Daydream_20261207_animate.glb",
+    "description": "Original Meshy Alice, SHA256 matches mission01 manifest.",
+    "sha256": "e7ebf1170cadaf3c52ad739984c6e055e291133e2bdff2ab47343f662146197b"
+  },
+  {
+    "name": "Meshy_AI_Mossbelly_Dragon_20261213_texture_remesh_tri.glb",
+    "description": "Meshy model supplied for the opening forest.",
+    "sha256": "30729eead65b6884ea21125263108a41bc664041be0a3ba33f37a109b1141fb3"
+  },
+  {
+    "name": "Meshy_AI_The_Spade_Sentinel_20261213_animate.glb",
+    "description": "Meshy model supplied for the opening forest.",
+    "sha256": "a19b4f9012ef3092cd651c84f60d24404faecf32be1c13d2aa72a86b8441ff0e"
+  },
+  {
+    "name": "Meshy_AI_The_Timekeeper_Rabbit_20261213_texture_remesh_tri.glb",
+    "description": "Meshy model supplied for the opening forest.",
+    "sha256": "6257cb1459e13a021c28cec6f6b418215ccf4f31b83fbab8cf89aa4c93c33929"
+  },
+  {
+    "name": "candy-cane-fence.glb",
+    "description": "Largest retained project source before resize and simplification. Original export hash unavailable.",
+    "sha256": "e7d59d7ff39e25b31b0d3d43c1f7783c85de655c1bcc383c1569a5806b511d7f"
+  },
+  {
+    "name": "gingerbread-candy-lighthouse.glb",
+    "description": "Largest retained project source before resize and simplification. Original export hash unavailable.",
+    "sha256": "9037d377a361f478531e7bb9ee23da869c01cdadda9bf7e6b391575f1b69847f"
+  }
+]

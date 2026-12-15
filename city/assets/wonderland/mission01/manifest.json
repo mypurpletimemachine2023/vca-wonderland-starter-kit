@@ -1,0 +1,1160 @@
+{
+  "purpose": "Mission 1 runtime derivatives; source Meshy GLBs stay in Downloads",
+  "optimizer": "glTF Transform CLI 4.2.1 + Pillow",
+  "texturePolicy": "1K world props; 2K characters; 1K data maps; offline-safe JPEG/PNG",
+  "assets": {
+    "teaCart": {
+      "source": "Meshy_AI_Whimsical_Teapot_Tea_Cart_20261207_texture.glb",
+      "sourceSha256": "6c9a34034c945fb5376c78bf9003c32b4a7e3ef4a4793aa705e1a56eb3ea65ad",
+      "runtimeFile": "teapot-tea-cart.glb",
+      "sourceBytes": 90132208,
+      "runtimeBytes": 6738116,
+      "sourceVertices": 977183,
+      "runtimeVertices": 85360,
+      "sourceTriangles": 1739740,
+      "runtimeTriangles": 104384,
+      "animationClips": 0,
+      "textures": [
+        {
+          "image": 0,
+          "role": "color",
+          "format": "jpeg",
+          "width": 1024,
+          "height": 1024,
+          "sourceBytes": 15631510,
+          "outputBytes": 481186
+        },
+        {
+          "image": 1,
+          "role": "data",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "sourceBytes": 2708592,
+          "outputBytes": 993989
+        },
+        {
+          "image": 2,
+          "role": "data",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "sourceBytes": 19643052,
+          "outputBytes": 1277245
+        }
+      ]
+    },
+    "queen": {
+      "source": "Meshy_AI_Queen_of_Hearts_20261207_texture.glb",
+      "sourceSha256": "24a1914f1b24db4226adc3893dce293828ecf5e8ec787671ddac86bf594846df",
+      "runtimeFile": "queen-of-hearts.glb",
+      "sourceBytes": 69122988,
+      "runtimeBytes": 7002052,
+      "sourceVertices": 769624,
+      "runtimeVertices": 87852,
+      "sourceTriangles": 1366752,
+      "runtimeTriangles": 109340,
+      "animationClips": 0,
+      "textures": [
+        {
+          "image": 0,
+          "role": "color",
+          "format": "jpeg",
+          "width": 2048,
+          "height": 2048,
+          "sourceBytes": 12147325,
+          "outputBytes": 1112239
+        },
+        {
+          "image": 1,
+          "role": "data",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "sourceBytes": 2456142,
+          "outputBytes": 961135
+        },
+        {
+          "image": 2,
+          "role": "data",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "sourceBytes": 13488195,
+          "outputBytes": 803769
+        }
+      ]
+    },
+    "roadster": {
+      "source": "Meshy_AI_Queen_of_Hearts_Roadster_20261207_texture (1).glb",
+      "sourceSha256": "285c358e2f6312fe051b8a522e61d3656c7b6911a38443c127a95669fcac9c1c",
+      "runtimeFile": "queen-roadster.glb",
+      "sourceBytes": 97897800,
+      "runtimeBytes": 8260008,
+      "sourceVertices": 1125681,
+      "runtimeVertices": 111086,
+      "sourceTriangles": 2029280,
+      "runtimeTriangles": 142048,
+      "animationClips": 0,
+      "textures": [
+        {
+          "image": 0,
+          "role": "color",
+          "format": "jpeg",
+          "width": 1024,
+          "height": 1024,
+          "sourceBytes": 15271877,
+          "outputBytes": 483259
+        },
+        {
+          "image": 1,
+          "role": "data",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "sourceBytes": 3270217,
+          "outputBytes": 1225158
+        },
+        {
+          "image": 2,
+          "role": "data",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "sourceBytes": 18980259,
+          "outputBytes": 1290693
+        }
+      ]
+    },
+    "hare": {
+      "source": "Meshy_AI_The_Clockwork_Hare_20261207_texture.glb",
+      "sourceSha256": "d2bb7d98027a871dee473000915d827a9529f437dd38dcf0b908198181bd8cb1",
+      "runtimeFile": "clockwork-hare.glb",
+      "sourceBytes": 93542060,
+      "runtimeBytes": 6045568,
+      "sourceVertices": 1020524,
+      "runtimeVertices": 77885,
+      "sourceTriangles": 1782808,
+      "runtimeTriangles": 89138,
+      "animationClips": 0,
+      "textures": [
+        {
+          "image": 0,
+          "role": "color",
+          "format": "jpeg",
+          "width": 1024,
+          "height": 1024,
+          "sourceBytes": 16080716,
+          "outputBytes": 422888
+        },
+        {
+          "image": 1,
+          "role": "data",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "sourceBytes": 1886669,
+          "outputBytes": 666602
+        },
+        {
+          "image": 2,
+          "role": "data",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "sourceBytes": 21521861,
+          "outputBytes": 1392537
+        }
+      ]
+    },
+    "castle": {
+      "source": "Meshy_AI_House_of_Cards_Castle_20261207_texture.glb",
+      "sourceSha256": "002522f8f9d35209536b42a31eacff04bdbfafb6f93e6d8ba38a370c1fbcc658",
+      "runtimeFile": "house-of-cards-castle.glb",
+      "sourceBytes": 99079120,
+      "runtimeBytes": 6484848,
+      "sourceVertices": 1024344,
+      "runtimeVertices": 76812,
+      "sourceTriangles": 1796280,
+      "runtimeTriangles": 89812,
+      "animationClips": 0,
+      "textures": [
+        {
+          "image": 0,
+          "role": "color",
+          "format": "jpeg",
+          "width": 1024,
+          "height": 1024,
+          "sourceBytes": 18581326,
+          "outputBytes": 572496
+        },
+        {
+          "image": 1,
+          "role": "data",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "sourceBytes": 2314560,
+          "outputBytes": 776902
+        },
+        {
+          "image": 2,
+          "role": "data",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "sourceBytes": 23846543,
+          "outputBytes": 1598160
+        }
+      ]
+    },
+    "alice": {
+      "source": "Meshy_AI_Patchwork_Daydream_20261207_animate.glb",
+      "sourceSha256": "e7ebf1170cadaf3c52ad739984c6e055e291133e2bdff2ab47343f662146197b",
+      "runtimeFile": "alice-patchwork.glb",
+      "sourceBytes": 50151116,
+      "runtimeBytes": 4517724,
+      "sourceVertices": 11287,
+      "runtimeVertices": 10908,
+      "sourceTriangles": 10000,
+      "runtimeTriangles": 10000,
+      "animationClips": 2,
+      "textures": [
+        {
+          "image": 0,
+          "role": "data",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "sourceBytes": 22731674,
+          "outputBytes": 1741375
+        },
+        {
+          "image": 1,
+          "role": "color",
+          "format": "jpeg",
+          "width": 2048,
+          "height": 2048,
+          "sourceBytes": 24390607,
+          "outputBytes": 1440482
+        },
+        {
+          "image": 2,
+          "role": "data",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "sourceBytes": 2148259,
+          "outputBytes": 597581
+        }
+      ]
+    },
+    "teaGarden": {
+      "source": "Meshy_AI_Queen_s_Tea_Garden_20261207_texture.glb",
+      "sourceSha256": "06631b074b1337ca8ec0d7a967bdf908e43e7c5b281e74a9e65d89206e70a57d",
+      "runtimeFile": "queens-tea-garden.glb",
+      "sourceBytes": 69240312,
+      "runtimeBytes": 4241904,
+      "sourceVertices": 618230,
+      "runtimeVertices": 36568,
+      "sourceTriangles": 1106228,
+      "runtimeTriangles": 44248,
+      "animationClips": 0,
+      "textures": [
+        {
+          "image": 0,
+          "role": "color",
+          "format": "jpeg",
+          "width": 1024,
+          "height": 1024,
+          "sourceBytes": 15016002,
+          "outputBytes": 460238
+        },
+        {
+          "image": 1,
+          "role": "data",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "sourceBytes": 2817466,
+          "outputBytes": 1076937
+        },
+        {
+          "image": 2,
+          "role": "data",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "sourceBytes": 18346429,
+          "outputBytes": 1267496
+        }
+      ]
+    },
+    "kenneyRoadStraight": {
+      "sourcePack": "kenney_city-kit-roads (3).zip",
+      "sourceAsset": "Models/GLB format/road-straight.glb",
+      "runtimeFile": "kenneyRoadStraight-embedded.glb",
+      "sourceSha256": "f8f744fb6fc96dedd5ad1f763b550166f2624a3757bf36b4b39969d2e7cacac5",
+      "sourceBytes": 5248,
+      "runtimeSha256": "5746155704a2adb13d66f56f09e4522cc837f2ea2696eae38e913857fc806391",
+      "runtimeBytes": 16732,
+      "approxTriangles": 44,
+      "meshCount": 1,
+      "materialCount": 1,
+      "embeddedImageCount": 1,
+      "license": "CC0"
+    },
+    "kenneyRoadCrossroad": {
+      "sourcePack": "kenney_city-kit-roads (3).zip",
+      "sourceAsset": "Models/GLB format/road-crossroad.glb",
+      "runtimeFile": "kenneyRoadCrossroad-embedded.glb",
+      "sourceSha256": "2dc52a28cf89ec88025a047c0f6fff4c643f16b0f50f0e9a1140f16230c28b12",
+      "sourceBytes": 10084,
+      "runtimeSha256": "f44badbd46862c10bddf6a2039d0e345af3794fd21b2e129b51eff7947bfe806",
+      "runtimeBytes": 21568,
+      "approxTriangles": 116,
+      "meshCount": 1,
+      "materialCount": 1,
+      "embeddedImageCount": 1,
+      "license": "CC0"
+    },
+    "kenneyRoadRoundabout": {
+      "sourcePack": "kenney_city-kit-roads (3).zip",
+      "sourceAsset": "Models/GLB format/road-roundabout.glb",
+      "runtimeFile": "kenneyRoadRoundabout-embedded.glb",
+      "sourceSha256": "6bde41e46040fa35c90f86a524fe5ff344ede07f50f077e1732762b82f8e2d66",
+      "sourceBytes": 105876,
+      "runtimeSha256": "75827b8f4ff12adf67421cfbeaa315b74a093fa7fda2237846db87442eb4576f",
+      "runtimeBytes": 117364,
+      "approxTriangles": 1636,
+      "meshCount": 1,
+      "materialCount": 1,
+      "embeddedImageCount": 1,
+      "license": "CC0"
+    },
+    "kenneyRoadBend": {
+      "sourcePack": "kenney_city-kit-roads (3).zip",
+      "sourceAsset": "Models/GLB format/road-bend.glb",
+      "runtimeFile": "kenneyRoadBend-embedded.glb",
+      "sourceSha256": "9752f63448c8e7a3d30ca2e0e1bb6784c5adb72b56a2b05667be8d546c1674bc",
+      "sourceBytes": 20164,
+      "runtimeSha256": "861c6b492d2e837f98d198cfb32010873460b5bea0a00dd96b1d746b3a5bddd4",
+      "runtimeBytes": 31648,
+      "approxTriangles": 260,
+      "meshCount": 1,
+      "materialCount": 1,
+      "embeddedImageCount": 1,
+      "license": "CC0"
+    },
+    "kenneyRoadBridge": {
+      "sourcePack": "kenney_city-kit-roads (3).zip",
+      "sourceAsset": "Models/GLB format/road-bridge.glb",
+      "runtimeFile": "kenneyRoadBridge-embedded.glb",
+      "sourceSha256": "5e2bdaabddf39b309a3b5d109d7c6423cd68829a8e63960fcc2d23d62c8425b0",
+      "sourceBytes": 24796,
+      "runtimeSha256": "db5383e3f90552e53fddf176e7b01f06bd76808fbe5cf00e0984fbcc8c3c81f5",
+      "runtimeBytes": 36276,
+      "approxTriangles": 240,
+      "meshCount": 1,
+      "materialCount": 1,
+      "embeddedImageCount": 1,
+      "license": "CC0"
+    },
+    "kenneyRoadSideExit": {
+      "sourcePack": "kenney_city-kit-roads (3).zip",
+      "sourceAsset": "Models/GLB format/road-side-exit.glb",
+      "runtimeFile": "kenneyRoadSideExit-embedded.glb",
+      "sourceSha256": "356df3d64123669461b7b176ab90173e1c8a84ab35af00034a62f2658e56c38f",
+      "sourceBytes": 24280,
+      "runtimeSha256": "1fe2929fd8614108cf6e39f63b1fd487026cb59288837650fb6e9a5e395f26ff",
+      "runtimeBytes": 35768,
+      "approxTriangles": 306,
+      "meshCount": 1,
+      "materialCount": 1,
+      "embeddedImageCount": 1,
+      "license": "CC0"
+    },
+    "kenneyRoadSplit": {
+      "sourcePack": "kenney_city-kit-roads (3).zip",
+      "sourceAsset": "Models/GLB format/road-split.glb",
+      "runtimeFile": "kenneyRoadSplit-embedded.glb",
+      "sourceSha256": "4ef637bb724062d2165f3a288254117ae8e2d88f301a84578a2f21ab57de5542",
+      "sourceBytes": 60128,
+      "runtimeSha256": "446ae938e1f732d5d9e3983092675e0c5cbe2b1eaa6410546e7e8f86899208c8",
+      "runtimeBytes": 71612,
+      "approxTriangles": 862,
+      "meshCount": 1,
+      "materialCount": 1,
+      "embeddedImageCount": 1,
+      "license": "CC0"
+    },
+    "kenneyRoadSlantHigh": {
+      "sourcePack": "kenney_city-kit-roads (3).zip",
+      "sourceAsset": "Models/GLB format/road-slant-high.glb",
+      "runtimeFile": "kenneyRoadSlantHigh-embedded.glb",
+      "sourceSha256": "ecd06a3227745a7967a886ca80c6b467ca29430c17119334b6e1a26c4193b692",
+      "sourceBytes": 5256,
+      "runtimeSha256": "1d8e20fd1ad5a9f8dd6ca24351bb61df372bc6a9d240be44c8dd25799c88f89b",
+      "runtimeBytes": 16740,
+      "approxTriangles": 44,
+      "meshCount": 1,
+      "materialCount": 1,
+      "embeddedImageCount": 1,
+      "license": "CC0"
+    },
+    "kenneyRoadHighwaySign": {
+      "sourcePack": "kenney_city-kit-roads (3).zip",
+      "sourceAsset": "Models/GLB format/sign-highway.glb",
+      "runtimeFile": "kenneyRoadHighwaySign-embedded.glb",
+      "sourceSha256": "95858108df403b7051f97598a78b93ddc398ac6cac85ad8abc0bf9198a9fe282",
+      "sourceBytes": 17288,
+      "runtimeSha256": "c0f9e6229fbc4de0222c38cd5da968387ed8685ee7451370ab289e7b8ea5bd59",
+      "runtimeBytes": 28772,
+      "approxTriangles": 180,
+      "meshCount": 1,
+      "materialCount": 1,
+      "embeddedImageCount": 1,
+      "license": "CC0"
+    },
+    "kenneyRoadBarrier": {
+      "sourcePack": "kenney_city-kit-roads (3).zip",
+      "sourceAsset": "Models/GLB format/construction-barrier.glb",
+      "runtimeFile": "kenneyRoadBarrier-embedded.glb",
+      "sourceSha256": "906f73a6d62d8de58a4c5a19e76ff95b460c42b37e5fa37478b8612f06793f26",
+      "sourceBytes": 7052,
+      "runtimeSha256": "67d40cf1d24420f7c0aa29cee34988affc98119d06ce57ca904e11d9d0cb712b",
+      "runtimeBytes": 18532,
+      "approxTriangles": 60,
+      "meshCount": 1,
+      "materialCount": 1,
+      "embeddedImageCount": 1,
+      "license": "CC0"
+    },
+    "kenneyRoadCone": {
+      "sourcePack": "kenney_city-kit-roads (3).zip",
+      "sourceAsset": "Models/GLB format/construction-cone.glb",
+      "runtimeFile": "kenneyRoadCone-embedded.glb",
+      "sourceSha256": "50ceae45cd1d71f738a8f7c40f8b6b46f360063c2754bf717aae54013d6f2ee4",
+      "sourceBytes": 7056,
+      "runtimeSha256": "c5af65555d55d50a66e4d06fb16e8e1e06cde9b56637e20f29c79600124d9ea5",
+      "runtimeBytes": 18532,
+      "approxTriangles": 66,
+      "meshCount": 1,
+      "materialCount": 1,
+      "embeddedImageCount": 1,
+      "license": "CC0"
+    },
+    "kenneyRoadStraightBarrier": {
+      "sourcePack": "kenney_city-kit-roads (3).zip",
+      "sourceAsset": "Models/GLB format/road-straight-barrier.glb",
+      "runtimeFile": "kenneyRoadStraightBarrier-embedded.glb",
+      "sourceSha256": "eeaf5469bb34b94e3edaf71c5d7c9da152c0a398f86c9ec6c234a82a42833e4e",
+      "sourceBytes": 4196,
+      "runtimeSha256": "f5e8ccc6b4baf2c9a019ff5ca7715e14a9a3a6e4c8da83b02465e8491b8a0c13",
+      "runtimeBytes": 15672,
+      "approxTriangles": 24,
+      "meshCount": 1,
+      "materialCount": 1,
+      "embeddedImageCount": 1,
+      "license": "CC0"
+    },
+    "kenneyRoadTrafficLight": {
+      "sourcePack": "kenney_city-kit-roads (3).zip",
+      "sourceAsset": "Models/GLB format/traffic-light.glb",
+      "runtimeFile": "kenneyRoadTrafficLight-embedded.glb",
+      "sourceSha256": "6c9ee253b7370e1043168493b2e662b349484a0cdd02100cff04d9d8d1bd9abb",
+      "sourceBytes": 20344,
+      "runtimeSha256": "a62ca67bd509523464c817735a5768295c5f3a183fcf143cdfa6e6b0714c9bdf",
+      "runtimeBytes": 31828,
+      "approxTriangles": 212,
+      "meshCount": 1,
+      "materialCount": 1,
+      "embeddedImageCount": 1,
+      "license": "CC0"
+    },
+    "kenneyBuildingA": {
+      "sourcePack": "kenney_city-kit-commercial_2.1.zip",
+      "sourceAsset": "Models/GLB format/building-a.glb",
+      "runtimeFile": "kenneyBuildingA-embedded.glb",
+      "sourceSha256": "5cf220f90ee3f21e7abe38055ca409a48aa8ef1d5ffab6e2deb99e5a5e1ed5e0",
+      "sourceBytes": 108936,
+      "runtimeSha256": "155b8f243633ed482493da0f29b805a6c7748e43f121ef5d3ee7c743016f2e58",
+      "runtimeBytes": 119996,
+      "approxTriangles": 1252,
+      "meshCount": 1,
+      "materialCount": 1,
+      "embeddedImageCount": 1,
+      "license": "CC0"
+    },
+    "kenneyBuildingB": {
+      "sourcePack": "kenney_city-kit-commercial_2.1.zip",
+      "sourceAsset": "Models/GLB format/building-b.glb",
+      "runtimeFile": "kenneyBuildingB-embedded.glb",
+      "sourceSha256": "3b5d3ac0799c024781d92bb15971d42f4f8e380554dc5cf6a40c2f07d948947a",
+      "sourceBytes": 106408,
+      "runtimeSha256": "968cd3170675970bde430e5b007ed70777059a25ede68671d0ab536f5c012773",
+      "runtimeBytes": 117468,
+      "approxTriangles": 1276,
+      "meshCount": 1,
+      "materialCount": 1,
+      "embeddedImageCount": 1,
+      "license": "CC0"
+    },
+    "kenneyBuildingC": {
+      "sourcePack": "kenney_city-kit-commercial_2.1.zip",
+      "sourceAsset": "Models/GLB format/building-c.glb",
+      "runtimeFile": "kenneyBuildingC-embedded.glb",
+      "sourceSha256": "f6887608a95a165503561730252c30506938803731c6546efca12bd47b1666bd",
+      "sourceBytes": 102788,
+      "runtimeSha256": "35ec81c361067c932eb0437e40a3d7ab528b66a84d51dd5a581acf2b5615ced0",
+      "runtimeBytes": 113848,
+      "approxTriangles": 1195,
+      "meshCount": 1,
+      "materialCount": 1,
+      "embeddedImageCount": 1,
+      "license": "CC0"
+    },
+    "kenneyBuildingD": {
+      "sourcePack": "kenney_city-kit-commercial_2.1.zip",
+      "sourceAsset": "Models/GLB format/building-d.glb",
+      "runtimeFile": "kenneyBuildingD-embedded.glb",
+      "sourceSha256": "40605608e9aca0c98e294acff4af0f74afa417a51d589be490ca98f33ce4c2f5",
+      "sourceBytes": 95160,
+      "runtimeSha256": "161feca856a6acce7e00704bceab543e8d75b92e6c0f69c1b44129889ab5d4c5",
+      "runtimeBytes": 106220,
+      "approxTriangles": 1100,
+      "meshCount": 1,
+      "materialCount": 1,
+      "embeddedImageCount": 1,
+      "license": "CC0"
+    },
+    "kenneyBuildingE": {
+      "sourcePack": "kenney_city-kit-commercial_2.1.zip",
+      "sourceAsset": "Models/GLB format/building-e.glb",
+      "runtimeFile": "kenneyBuildingE-embedded.glb",
+      "sourceSha256": "edbe5b49858a3c83e72d3cf496129c06082ef3a3d6005769f8883138e275b456",
+      "sourceBytes": 128208,
+      "runtimeSha256": "ec55119fc76d83f4ecd70fb5e7180f42322c78722a575ffe8fd9af3b3a4e0eb9",
+      "runtimeBytes": 139264,
+      "approxTriangles": 1509,
+      "meshCount": 1,
+      "materialCount": 1,
+      "embeddedImageCount": 1,
+      "license": "CC0"
+    },
+    "kenneyBuildingF": {
+      "sourcePack": "kenney_city-kit-commercial_2.1.zip",
+      "sourceAsset": "Models/GLB format/building-f.glb",
+      "runtimeFile": "kenneyBuildingF-embedded.glb",
+      "sourceSha256": "633a25f7fb3ccf98e304a885a36ed900aecee5bde7ecd554729dec753cceea78",
+      "sourceBytes": 148952,
+      "runtimeSha256": "4d410982e08b0e17d89b7cb467df39e93541b7fb8a2619388c3902a2107875d1",
+      "runtimeBytes": 160008,
+      "approxTriangles": 1794,
+      "meshCount": 1,
+      "materialCount": 1,
+      "embeddedImageCount": 1,
+      "license": "CC0"
+    },
+    "kenneyBuildingLowDetailA": {
+      "sourcePack": "kenney_city-kit-commercial_2.1.zip",
+      "sourceAsset": "Models/GLB format/low-detail-building-a.glb",
+      "runtimeFile": "kenneyBuildingLowDetailA-embedded.glb",
+      "sourceSha256": "c3986108805f0aa7e27e566f5052cb5e8d478417e267779e55ade583ea809a0a",
+      "sourceBytes": 14340,
+      "runtimeSha256": "8b3a22dfcc231a63009174cba83f849f078454ae5f14a375728635bcad8213be",
+      "runtimeBytes": 25404,
+      "approxTriangles": 188,
+      "meshCount": 1,
+      "materialCount": 1,
+      "embeddedImageCount": 1,
+      "license": "CC0"
+    },
+    "kenneyBuildingLowDetailB": {
+      "sourcePack": "kenney_city-kit-commercial_2.1.zip",
+      "sourceAsset": "Models/GLB format/low-detail-building-b.glb",
+      "runtimeFile": "kenneyBuildingLowDetailB-embedded.glb",
+      "sourceSha256": "ef2ab63731c38a469df7f993c26b0e8137746f90ac20ed9485d61f48aa50fbdb",
+      "sourceBytes": 16336,
+      "runtimeSha256": "0c97b4a9d539c8a5c80ab70585dd3e568a7ff7a3de63271d73d3c1be00d76f4d",
+      "runtimeBytes": 27400,
+      "approxTriangles": 200,
+      "meshCount": 1,
+      "materialCount": 1,
+      "embeddedImageCount": 1,
+      "license": "CC0"
+    },
+    "kenneyBuildingLowDetailC": {
+      "sourcePack": "kenney_city-kit-commercial_2.1.zip",
+      "sourceAsset": "Models/GLB format/low-detail-building-c.glb",
+      "runtimeFile": "kenneyBuildingLowDetailC-embedded.glb",
+      "sourceSha256": "91ea91b2399cbb94e9b2209e12823dc5b720affc7163f74e0cb8ee07faf62d85",
+      "sourceBytes": 12284,
+      "runtimeSha256": "4d4fe5b5d359383d7542be2d4dba0c50b22776dd02332d39e2fb00877d5eb579",
+      "runtimeBytes": 23340,
+      "approxTriangles": 142,
+      "meshCount": 1,
+      "materialCount": 1,
+      "embeddedImageCount": 1,
+      "license": "CC0"
+    },
+    "kenneyBuildingLowDetailD": {
+      "sourcePack": "kenney_city-kit-commercial_2.1.zip",
+      "sourceAsset": "Models/GLB format/low-detail-building-d.glb",
+      "runtimeFile": "kenneyBuildingLowDetailD-embedded.glb",
+      "sourceSha256": "cca2c05bba22e1e33c5aeb3c4746843b61235cc75cb2c0269e9e0755b276f121",
+      "sourceBytes": 8716,
+      "runtimeSha256": "4dc15b41f6bb5c9d33e62d3cceac685bb40ea6495b559a4c39602bdd56274005",
+      "runtimeBytes": 19780,
+      "approxTriangles": 106,
+      "meshCount": 1,
+      "materialCount": 1,
+      "embeddedImageCount": 1,
+      "license": "CC0"
+    },
+    "kenneyBuildingLowDetailE": {
+      "sourcePack": "kenney_city-kit-commercial_2.1.zip",
+      "sourceAsset": "Models/GLB format/low-detail-building-e.glb",
+      "runtimeFile": "kenneyBuildingLowDetailE-embedded.glb",
+      "sourceSha256": "48c9554b54c6a6089ebf7d8acd0186fe5936dfc1711cabebdd97ad918b340fba",
+      "sourceBytes": 8240,
+      "runtimeSha256": "39d335ba116c4d9ef5cee715bde1b30c96433ecbaeec459f810996d7e200b906",
+      "runtimeBytes": 19296,
+      "approxTriangles": 96,
+      "meshCount": 1,
+      "materialCount": 1,
+      "embeddedImageCount": 1,
+      "license": "CC0"
+    },
+    "kenneyBuildingLowDetailF": {
+      "sourcePack": "kenney_city-kit-commercial_2.1.zip",
+      "sourceAsset": "Models/GLB format/low-detail-building-f.glb",
+      "runtimeFile": "kenneyBuildingLowDetailF-embedded.glb",
+      "sourceSha256": "adc5b93981bb86aca9c7459e35920647039aa217d51705e445d4e699d2c54967",
+      "sourceBytes": 6932,
+      "runtimeSha256": "c2150328273065408e1be0dca0481e716e67194da258d1e65f963cc50041f876",
+      "runtimeBytes": 17996,
+      "approxTriangles": 88,
+      "meshCount": 1,
+      "materialCount": 1,
+      "embeddedImageCount": 1,
+      "license": "CC0"
+    },
+    "candyCaneFence": {
+      "sourceFile": "Meshy_AI_Candy_Cane_Fence_20261208_texture.glb",
+      "sourceSha256": "7a606a5b1593fb183f490b05498849f78d17c128e69d1f7fb446e66953a8d16e",
+      "sourceBytes": 55625356,
+      "sourceTriangles": 648884,
+      "runtimeFile": "candy-cane-fence.glb",
+      "runtimeSha256": "513c8f3f78229bfd8a8c4ca6bef2a063bbbbf47d45ad5176a9c09ce0d9453d3c",
+      "runtimeBytes": 9618792,
+      "runtimeTriangles": 51908,
+      "optimization": "glTF Transform 4.5.1: simplify + KHR_mesh_quantization + 2048px textures",
+      "notes": "Original Meshy GLB remains untouched in Downloads."
+    },
+    "gingerbreadLighthouse": {
+      "sourceFile": "Meshy_AI_Gingerbread_Candy_Lighthouse_20261208_image-to-3d-texture.glb",
+      "sourceSha256": "1ddbe023f4e90aca653a47b639ae43b77ed752ea18810c5757d9747a9c48fbc7",
+      "sourceBytes": 111955228,
+      "sourceTriangles": 2461912,
+      "runtimeFile": "gingerbread-candy-lighthouse.glb",
+      "runtimeSha256": "0bfe5f8cc97e04eb5c6f2a0e46034cc88b0f4b2d9f0e9d7d2c676e6f8515927d",
+      "runtimeBytes": 14976088,
+      "runtimeTriangles": 196948,
+      "optimization": "glTF Transform 4.5.1: simplify + KHR_mesh_quantization + 2048px textures",
+      "notes": "Original Meshy GLB remains untouched in Downloads."
+    },
+    "mosswoodArch": {
+      "sourceFile": "Meshy_AI_Mosswood_Arch_0926150459_texture.glb",
+      "sourceBytes": 49745684,
+      "sourceSha256": "da0490bf5d9b87f51a11654fc7c740d13325eb43cf52119c0a95baa42c8b3a6b",
+      "runtimeFile": "mosswood-arch.glb",
+      "runtimeBytes": 6554664,
+      "runtimeSha256": "422dc502c1fbc10667854d9e98bc662cd93d513f4852e37f5c9aacccf10c02e3",
+      "runtimeTriangles": 114921,
+      "provenance": "Local Meshy GLB supplied by Alex; original retained in Downloads. No independent license assertion.",
+      "optimization": "glTF Transform simplify ratio0.08; texture repack1024; no Draco runtime requirement"
+    },
+    "teaGardenArch": {
+      "sourceFile": "Meshy_AI_Queen_s_Tea_Garden_20261207_texture (4).glb",
+      "sourceBytes": 69240312,
+      "sourceSha256": "06631b074b1337ca8ec0d7a967bdf908e43e7c5b281e74a9e65d89206e70a57d",
+      "runtimeFile": "queens-tea-garden-arch.glb",
+      "runtimeBytes": 4241904,
+      "runtimeSha256": "b2c43a451a05dcf2dd66411148dbcce413f63dc742c0ce473d9b557bd371939a",
+      "runtimeTriangles": 44248,
+      "sourceInspection": {
+        "vertices": 618230,
+        "triangles": 1106228,
+        "meshCount": 1,
+        "materialCount": 1,
+        "animationClips": [],
+        "skins": 0,
+        "meshLocalBounds": {
+          "min": [
+            -0.951898992061615,
+            -0.8287580013275146,
+            -0.21719799935817719
+          ],
+          "max": [
+            0.951295018196106,
+            0.8300880193710327,
+            0.2176859974861145
+          ],
+          "size": [
+            1.903194010257721,
+            1.6588460206985474,
+            0.4348839968442917
+          ]
+        },
+        "rootNodes": [
+          {
+            "matrix": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "mesh": 0
+          }
+        ]
+      },
+      "runtimeInspection": {
+        "vertices": 36568,
+        "triangles": 44248,
+        "meshCount": 1,
+        "materialCount": 1,
+        "animationClips": [],
+        "skins": 0,
+        "meshLocalBounds": {
+          "min": [
+            -0.9518849849700928,
+            -0.8284239768981934,
+            -0.21719799935817719
+          ],
+          "max": [
+            0.9512509703636169,
+            0.8300880193710327,
+            0.21741600334644318
+          ],
+          "size": [
+            1.9031359553337097,
+            1.658511996269226,
+            0.43461400270462036
+          ]
+        },
+        "rootNodes": [
+          {
+            "mesh": 0
+          }
+        ]
+      },
+      "textures": [
+        {
+          "image": 0,
+          "role": "color",
+          "format": "jpeg",
+          "width": 1024,
+          "height": 1024,
+          "sourceBytes": 15016002,
+          "outputBytes": 460238
+        },
+        {
+          "image": 1,
+          "role": "data",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "sourceBytes": 2817466,
+          "outputBytes": 1076937
+        },
+        {
+          "image": 2,
+          "role": "data",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "sourceBytes": 18346429,
+          "outputBytes": 1267496
+        }
+      ],
+      "matchesExistingSource": "teaGarden",
+      "comparisonSourceKey": "teaGarden",
+      "provenance": "Local Meshy GLB supplied by Alex; original retained in Downloads. No independent license assertion.",
+      "optimization": "glTF Transform CLI4.2.1 simplify ratio0.04/error0.005 border locked; texture repack1024; no Draco"
+    },
+    "spadeSentinel": {
+      "sourceFile": "Meshy_AI_The_Spade_Sentinel_20261207_texture.glb",
+      "sourceBytes": 63261112,
+      "sourceSha256": "4401b29f748b335f26fab2e032cfde7be523fb414488f9795e77a5c254d54848",
+      "runtimeFile": "spade-sentinel.glb",
+      "runtimeBytes": 3553556,
+      "runtimeSha256": "f59b6f5576ee45c1ceb94bcd91a5ad11f70b6861c5bcb1f3e66ea372d14b8d71",
+      "runtimeTriangles": 38706,
+      "sourceInspection": {
+        "vertices": 547601,
+        "triangles": 967698,
+        "meshCount": 1,
+        "materialCount": 1,
+        "animationClips": [],
+        "skins": 0,
+        "meshLocalBounds": {
+          "min": [
+            -0.5792170166969299,
+            -0.9516199827194214,
+            -0.21560600399971008
+          ],
+          "max": [
+            0.5802220106124878,
+            0.9505490064620972,
+            0.22216899693012238
+          ],
+          "size": [
+            1.1594390273094177,
+            1.9021689891815186,
+            0.43777500092983246
+          ]
+        },
+        "rootNodes": [
+          {
+            "matrix": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "mesh": 0
+          }
+        ]
+      },
+      "runtimeInspection": {
+        "vertices": 33043,
+        "triangles": 38706,
+        "meshCount": 1,
+        "materialCount": 1,
+        "animationClips": [],
+        "skins": 0,
+        "meshLocalBounds": {
+          "min": [
+            -0.5792170166969299,
+            -0.9514930248260498,
+            -0.2153639942407608
+          ],
+          "max": [
+            0.5800079703330994,
+            0.950160026550293,
+            0.22172999382019043
+          ],
+          "size": [
+            1.1592249870300293,
+            1.9016530513763428,
+            0.43709398806095123
+          ]
+        },
+        "rootNodes": [
+          {
+            "mesh": 0
+          }
+        ]
+      },
+      "textures": [
+        {
+          "image": 0,
+          "role": "color",
+          "format": "jpeg",
+          "width": 1024,
+          "height": 1024,
+          "sourceBytes": 14180191,
+          "outputBytes": 356726
+        },
+        {
+          "image": 1,
+          "role": "data",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "sourceBytes": 1968856,
+          "outputBytes": 735351
+        },
+        {
+          "image": 2,
+          "role": "data",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "sourceBytes": 17974138,
+          "outputBytes": 1170303
+        }
+      ],
+      "matchesExistingSource": null,
+      "comparisonSourceKey": null,
+      "provenance": "Local Meshy GLB supplied by Alex; original retained in Downloads. No independent license assertion.",
+      "optimization": "glTF Transform CLI4.2.1 simplify ratio0.04/error0.005 border locked; texture repack1024; no Draco"
+    },
+    "queenFar": {
+      "sourceFile": "Meshy_AI_Queen_of_Hearts_20261207_texture (2).glb",
+      "sourceBytes": 69122988,
+      "sourceSha256": "24a1914f1b24db4226adc3893dce293828ecf5e8ec787671ddac86bf594846df",
+      "runtimeFile": "queen-far.glb",
+      "runtimeBytes": 3965188,
+      "runtimeSha256": "6c7bb21cf8d19f38ed6f0f04a69a3d4a0266d56b5bbcea1dfe69f26f5e6d4330",
+      "runtimeTriangles": 54670,
+      "sourceInspection": {
+        "vertices": 769624,
+        "triangles": 1366752,
+        "meshCount": 1,
+        "materialCount": 1,
+        "animationClips": [],
+        "skins": 0,
+        "meshLocalBounds": {
+          "min": [
+            -0.6311249732971191,
+            -0.9516299962997437,
+            -0.4726429879665375
+          ],
+          "max": [
+            0.6424530148506165,
+            0.9427520036697388,
+            0.47359201312065125
+          ],
+          "size": [
+            1.2735779881477356,
+            1.8943819999694824,
+            0.9462350010871887
+          ]
+        },
+        "rootNodes": [
+          {
+            "matrix": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "mesh": 0
+          }
+        ]
+      },
+      "runtimeInspection": {
+        "vertices": 47107,
+        "triangles": 54670,
+        "meshCount": 1,
+        "materialCount": 1,
+        "animationClips": [],
+        "skins": 0,
+        "meshLocalBounds": {
+          "min": [
+            -0.630482017993927,
+            -0.9515529870986938,
+            -0.4721989929676056
+          ],
+          "max": [
+            0.642270028591156,
+            0.9426249861717224,
+            0.4732399880886078
+          ],
+          "size": [
+            1.272752046585083,
+            1.8941779732704163,
+            0.9454389810562134
+          ]
+        },
+        "rootNodes": [
+          {
+            "mesh": 0
+          }
+        ]
+      },
+      "textures": [
+        {
+          "image": 0,
+          "role": "color",
+          "format": "jpeg",
+          "width": 1024,
+          "height": 1024,
+          "sourceBytes": 12147325,
+          "outputBytes": 363279
+        },
+        {
+          "image": 1,
+          "role": "data",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "sourceBytes": 2456142,
+          "outputBytes": 961135
+        },
+        {
+          "image": 2,
+          "role": "data",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "sourceBytes": 13488195,
+          "outputBytes": 803769
+        }
+      ],
+      "matchesExistingSource": "queen",
+      "comparisonSourceKey": "queen",
+      "provenance": "Local Meshy GLB supplied by Alex; original retained in Downloads. No independent license assertion.",
+      "optimization": "glTF Transform CLI4.2.1 simplify ratio0.04/error0.005 border locked; texture repack1024; no Draco"
+    },
+    "dragonCastle": {
+      "key": "dragonCastle",
+      "sourceFile": "Meshy_AI_Gingerbread_Dragon_Castle_20261208_texture.glb",
+      "sourceBytes": 226626380,
+      "sourceSha256": "c18fd24a629f9b8eef1dbaae381907df74b80c2791f5ffb3950d182ed481b7cc",
+      "runtimeFile": "gingerbread-dragon-castle.glb",
+      "runtimeBytes": 6775376,
+      "runtimeSha256": "75dbbb857f98a02185010a4305071a3fdb3c496a7cb6b1cc74c0dfe3ed96b72c",
+      "sourceInspection": {
+        "vertices": 3384478,
+        "triangles": 6181252,
+        "animationClips": 0,
+        "meshes": 1,
+        "materials": 1,
+        "skins": 0,
+        "meshLocalBounds": {
+          "min": [
+            -0.9517719745635986,
+            -0.5894219875335693,
+            -0.5727030038833618
+          ],
+          "max": [
+            0.9514740109443665,
+            0.5909850001335144,
+            0.576545000076294
+          ],
+          "size": [
+            1.903245985507965,
+            1.1804069876670837,
+            1.1492480039596558
+          ]
+        },
+        "meshNodes": [
+          {
+            "matrix": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "mesh": 0
+          }
+        ]
+      },
+      "runtimeInspection": {
+        "vertices": 79349,
+        "triangles": 92668,
+        "animationClips": 0,
+        "meshes": 1,
+        "materials": 1,
+        "skins": 0,
+        "meshLocalBounds": {
+          "min": [
+            -0.9514819979667664,
+            -0.5894200205802917,
+            -0.5725799798965454
+          ],
+          "max": [
+            0.9511629939079285,
+            0.5909299850463867,
+            0.5759760141372681
+          ],
+          "size": [
+            1.9026449918746948,
+            1.1803500056266785,
+            1.1485559940338135
+          ]
+        },
+        "meshNodes": [
+          {
+            "mesh": 0
+          }
+        ]
+      },
+      "textures": [],
+      "optimization": "glTF Transform CLI4.2.1 optimize simplify ratio0.03 then simplify ratio0.5 when over120K triangles; error0.005 border locked; texture repack1024; no Draco",
+      "provenance": "Actual local Meshy GLB supplied by Alex. Original remains untouched in Downloads. No independent license assertion.",
+      "visualIdentity": "Filename identifies gingerbread dragon castle; actual dragon/mouth appearance requires browser visual inspection.",
+      "runtimeTextureInspection": [
+        {
+          "image": 0,
+          "role": "color",
+          "mimeType": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "runtimeBytes": 675614
+        },
+        {
+          "image": 1,
+          "role": "data",
+          "mimeType": "image/png",
+          "width": 1024,
+          "height": 1024,
+          "runtimeBytes": 811560
+        },
+        {
+          "image": 2,
+          "role": "data",
+          "mimeType": "image/png",
+          "width": 1024,
+          "height": 1024,
+          "runtimeBytes": 1635449
+        }
+      ]
+    }
+  },
+  "supplyNotes": {
+    "addedFrom": "Local Kenney and user-supplied Wonderland Cheshire archives in Downloads",
+    "externalGeneration": "Not used; this pass uses supplied Meshy GLBs, Kenney CC0 GLBs, and provided Cheshire art."
+  }
+}

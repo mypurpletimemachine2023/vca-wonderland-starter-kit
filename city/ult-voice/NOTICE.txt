@@ -1,0 +1,13 @@
+The Queen's Ultimatum | Dialogue credits
+
+The Spade Sentinel and White Rabbit dialogue is synthetic speech rendered
+locally for this game with Kokoro-82M v1.0. British English presets
+bm_george and bm_fable are used respectively with different timing and pitch.
+The Kokoro model and voice repository identifies Apache License 2.0.
+Only finished MP3 audio is packaged. Model weights, voice embeddings,
+speech tools and training recordings are not bundled with the game.
+
+Model and training credits: https://huggingface.co/hexgrad/Kokoro-82M
+Voice inventory: https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md
+License: https://www.apache.org/licenses/LICENSE-2.0
+Production tools: https://github.com/thewh1teagle/kokoro-onnx

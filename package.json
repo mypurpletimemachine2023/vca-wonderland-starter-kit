@@ -1,6 +1,6 @@
 {
   "name": "vca-wonderland-starter-kit",
-  "version": "1.3.1",
+  "version": "1.3.3",
   "description": "VCA Game Engine Creator 0.2 and Wonderland Hustle browser workshop",
   "type": "module",
   "private": true,

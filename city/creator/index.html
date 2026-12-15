@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>VCA GAME ENGINE • Wonderland Hustle</title><link rel="icon" href="data:,"><link rel="stylesheet" href="./style.css"></head>
+<body>
+<script type="importmap">{"imports":{"three":"../vendor/three.module.min.js"}}</script>
+<header><a class="brand" href="../index.html" aria-label="Back to Wonderland"><svg viewBox="0 0 36 30"><path fill="#57bcff" d="M0 2h9l9 16 9-16h9L20 29h-4Z"/><path fill="white" d="m13 2 5 9 5-9Z"/></svg>VCA <span>GAME ENGINE</span></a>
+<div class="project">Wonderland Hustle <small> / &nbsp; Creator 0.2</small></div>
+<div class="transport"><button id="play" class="primary">▶ &nbsp; Drive</button><button id="stop" disabled>■ &nbsp; Stop</button></div>
+<div class="right"><button id="undo" title="Undo (Ctrl Z)">↶</button><button id="redo" title="Redo (Ctrl Y)">↷</button><button id="save">Save</button></div></header>
+<main>
+<aside><div id="dock"></div><div id="palette" hidden></div><div id="hierarchy"><h2>Hierarchy <small id="count"></small></h2><input type="search" id="search" placeholder="Find by name or ID…" aria-label="Search hierarchy"><div id="tree"></div></div></aside>
+<section id="center">
+<nav><button class="drawer" id="browse">Scene</button><button class="drawer" id="inspectTouch">Inspect</button><div id="tools"><button id="translate" title="Move (W)">✥ Move</button><button id="rotate" title="Rotate (E)">⟳ Rotate</button><button id="scale" title="Scale (R)">⤢ Scale</button></div><button id="space">World</button><button id="snap">Snap</button><button id="focus">Focus · F</button><button id="max" title="Maximize viewport">⛶</button></nav>
+<div id="canvas"><iframe title="Wonderland viewport" allow="autoplay"></iframe><div id="load"><strong>Opening Winter City</strong><span>Preparing the full city, lighting and roads…</span><progress></progress></div><div id="badge">SCENE</div></div>
+<div class="places" id="places"></div>
+</section>
+<aside id="inspector"><h2>Inspector <small id="dirty"></small></h2>
+<div id="tabs"><button data-tab="object">Object</button><button data-tab="world">Lighting</button><button data-tab="drive">Driving</button><button data-tab="rules">Story</button></div>
+<div id="fields"></div></aside></main>
+<footer><span id="status" role="status">Connecting…</span><span id="help">RMB + WASD fly &nbsp; · &nbsp; Alt + drag orbit &nbsp; · &nbsp; Wheel zoom</span><span id="perf"></span></footer>
+<script type="module" src="./editor.mjs"></script></body></html>

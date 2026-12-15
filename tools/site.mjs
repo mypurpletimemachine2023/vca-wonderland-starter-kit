@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url'
 const project = fileURLToPath(new URL('../', import.meta.url))
 const mode = process.argv[2]
 const out = resolve(project, 'dist')
-const files = ['creator','sample','game','vendor','docs','index.html','LICENSE','ASSET_LICENSES.md','THIRD_PARTY_NOTICES.md']
+const files = ['city','creator','sample','game','vendor','docs','index.html','LICENSE','ASSET_LICENSES.md','THIRD_PARTY_NOTICES.md']
 if (mode === 'build') {
   // Never publish a working directory or its Git history as a static site.
   function copy(src, dst) {
@@ -26,7 +26,7 @@ if (mode === 'build') {
 } else {
   const root = mode === 'preview' ? out : resolve(project)
   const port = Number(process.env.PORT || 4173)
-  const types = {'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.mjs':'text/javascript','.glb':'model/gltf-binary','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp','.pdf':'application/pdf','.json':'application/json'}
+  const types = {'.mp3':'audio/mpeg','.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.mjs':'text/javascript','.glb':'model/gltf-binary','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp','.pdf':'application/pdf','.json':'application/json'}
   createServer((req,res)=>{
     try {
       const path = decodeURIComponent(new URL(req.url,'http://localhost').pathname).slice(1)
