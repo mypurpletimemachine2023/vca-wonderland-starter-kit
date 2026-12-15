@@ -1,0 +1,146 @@
+<!-- Commercial campaign shell for integration reference. Use sample/index.html to play the kit. -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script type="importmap">{"imports":{"three":"../vendor/three.module.min.js"}}</script>
+  <!-- Opening models are fetched during module parsing, before city construction. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Wonderland Hustle | Alpha 1.3.1 · The Queen’s Tea Tax</title>
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%270%200%2064%2064%27%3E%3Crect%20width=%2764%27%20height=%2764%27%20rx=%2711%27%20fill=%27%23251c30%27/%3E%3Cpath%20d=%27M32%208l4%2018%2018%206-18%205-4%2019-5-19-18-5%2018-6z%27%20fill=%27%23ffd78b%27/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css?v=ultimatum-02">
+</head>
+<body data-build="WH-A11">
+  <button id="audio-toggle" type="button" aria-label="Toggle music and sound" aria-pressed="false">Sound on</button>
+  <span id="build-version">Alpha 1.3.1 · WH-A11</span>
+  <main id="view" aria-label="Wonderland Hustle 3D playfield"></main>
+  <div id="winter-glass" aria-hidden="true"><canvas></canvas></div>
+  <section id="radio" aria-label="Looking Glass FM">
+    <button id="tune" aria-label="Toggle radio controls" aria-expanded="true">♫</button>
+    <div class="receiver">
+      <div class="station"><strong>LOOKING GLASS FM</strong><span id="dial">98.7</span></div>
+      <div id="song" aria-live="polite"></div>
+      <div class="transport">
+        <button id="prev-song" aria-label="Previous track">❙◀</button>
+        <button id="play-song" aria-label="Play music">▶</button>
+        <button id="next-song" aria-label="Next track">▶❙</button>
+        <span id="radio-time"></span>
+      </div>
+      <div class="needle"><i></i></div>
+    </div>
+  </section>
+  <div id="menu-art" aria-hidden="true"></div>
+  <div id="hud" hidden>
+    <header>
+      <strong class="royal-wordmark" aria-label="Wonderland Hustle">Wonderland <i>Hustle</i></strong>
+      <div id="task"></div>
+    </header>
+    <div id="status-stack">
+      <div id="route" hidden>
+        <b id="route-arrow" aria-hidden="true">▲</b>
+        <div><span id="route-name"></span><small id="route-range"></small></div>
+      </div>
+      <div id="drive-guide" hidden aria-label="Driving controls">
+        <span><b>W / ↑</b> Accelerate</span><span><b>E</b> Exit</span>
+        <span><b>A / D</b> Steer</span>
+        <span><b>C</b> Drift</span>
+        <span><b>Shift</b> Boost</span>
+      </div>
+      <div id="boss" hidden>
+        <div class="boss-label"><b>Candy Cane Titan</b><strong id="boss-cue"></strong></div>
+        <meter id="boss-life" aria-label="Titan health" min="0" max="8" value="8">8</meter>
+        <progress id="boss-timing" aria-label="Time remaining in this attack phase" max="1" value="0" hidden></progress>
+      </div>
+      <div id="prep-callout" aria-label="Night readiness" hidden></div>
+    </div>
+    <aside aria-label="Run status">
+      <div class="cap"><b id="phase"></b><b id="clock"></b></div>
+      <canvas id="radar" width="150" height="150" aria-label="Mini-map"></canvas>
+      <div id="bars"></div><span id="fps" aria-label="Frames per second">– FPS</span><button id="retry-delivery" type="button" hidden>Retry delivery ↻</button>
+      <div id="tiny-badge" hidden aria-live="polite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6M10 2v6l-4.8 8.6A3.6 3.6 0 0 0 8.4 22h7.2a3.6 3.6 0 0 0 3.2-5.4L14 8V2M8.1 16h7.8"/></svg><b>TINY</b></div>
+    </aside>
+  </div>
+  <div id="player-ui">
+    <div id="feedback">
+      <div id="toast" role="status"></div>
+      <div id="onboarding" hidden></div>
+      <div id="prompt"></div>
+    </div>
+    <footer id="keys" hidden><span>WASD Drive · C Drift · Shift Boost · Space Hover · Q/R Altitude · Drag or Z/X Orbit · V Center · Wheel Zoom · Esc Pause</span></footer>
+    <div id="touch" aria-label="Touch controls" hidden>
+      <div class="direction-pad">
+        <button id="touch-pause" type="button" aria-label="Pause">Ⅱ</button>
+        <button data-k="KeyW" aria-label="Forward">▲</button>
+        <button data-k="KeyA" aria-label="Left">◀</button>
+        <button data-k="KeyS" aria-label="Backward or brake">▼</button>
+        <button data-k="KeyD" aria-label="Right">▶</button>
+      </div>
+      <div class="action-pad">
+        <button id="board-car" data-k="KeyE">Exit</button>
+        <button id="touch-shift" class="foot-key" data-k="ShiftLeft" aria-label="Run while held">Run</button>
+        <button class="vehicle-key" data-k="KeyC">Drift</button>
+        <button class="vehicle-key" data-k="Space">Hover</button>
+        <button class="vehicle-key altitude-key" data-k="KeyQ" aria-label="Ascend a flight level">Up</button>
+        <button class="vehicle-key altitude-key" data-k="KeyR" aria-label="Descend a flight level">Down</button>
+      </div>
+    </div>
+  </div>
+  <section id="panel" class="royal-menu" aria-label="Game menu">
+    <div class="crest">VIBE CODE ARCADE PRESENTS</div>
+    <h1 class="menu-title"><img src="assets/wonderland/royal/title-logo.png" alt="Wonderland Hustle" width="1024" height="341"></h1>
+    <div class="menu-rule" aria-hidden="true">✦ ♡ ✦</div>
+    <p>The Queen’s Tea Tax<br>Serve the Queen or wreck her candy kingdom.</p>
+    <div id="candy-loader">
+      <div class="load-label"><span id="load-stage">Opening Wonderland</span><output id="load-percent">0%</output></div>
+      <progress id="loading-progress" max="100" value="0" aria-labelledby="load-stage"></progress>
+    </div>
+    <div class="chapters"><button type="button" id="story" disabled>Play Wonderland</button><button disabled id="resume-tax" hidden>Replay Tea Tax</button><button disabled id="chaos">Chaos · Jail Lane</button><a id="engine" href="/games/wonderland/starter/creator/index.html" target="_top">VCA Game Engine</a></div>
+    <div hidden inert><button id="start" disabled>Preparing…</button><button id="explore" disabled></button></div>
+    <nav class="resources" aria-label="Developer resources"><a target="_blank" rel="noopener" href="https://github.com/mypurpletimemachine2023/vca-wonderland-starter-kit">GitHub</a><a target="_blank" rel="noopener" href="/games/wonderland/starter/docs/Field-Guide.pdf">Developer guide</a><a href="/games/wonderland/starter/VCA-Wonderland-Starter-Kit.zip" download>Starter kit ↓</a></nav><div class="small">Alpha 1.3.1 · Safari · Share → Add to Home Screen<br>3D models made possible with Meshy.ai</div>
+  </section>
+  <dialog id="cabinet" aria-labelledby="cabinet-title">
+    <header><h2 id="cabinet-title">Controls</h2><form method="dialog"><button type="submit" autofocus>Back</button></form></header>
+    <div id="control-list">
+      <p>Talk to the Sentinel, then follow the road to the White Rabbit. Use E to interact.</p>
+      <dl>
+        <dt>Drive / brake</dt><dd>W / S or ↑ / ↓</dd>
+        <dt>Exit / enter</dt><dd>E near the roadster</dd>
+        <dt>Free Roam</dt><dd>WASD walk · Shift run · Drag to look · V recenter</dd>
+      <dt>Steer</dt><dd>A / D or ← / →</dd>
+        <dt>Drift</dt><dd>Hold C and steer. Release to kick.</dd>
+        <dt>Boost</dt><dd>Shift while accelerating</dd>
+        <dt>Hover</dt><dd>Space · Q up · R down</dd>
+        <dt>Camera</dt><dd>Drag or Z / X · Wheel zoom · V reset</dd>
+        <dt>Pause / Retry</dt><dd>Esc / Backspace</dd>
+      </dl>
+      <p class="touch-tip">On touch screens, push the stick forward to drive and slide sideways to steer. Hold Drift with a turn, then release. Tap Ⅱ to pause or retry.</p>
+    </div>
+    <div id="options-list" hidden>
+      <div id="option-buttons"></div>
+      <p id="no-mixer" hidden>Audio mixing is unavailable in this browser.</p>
+    </div>
+  </dialog>
+  <div id="pause-actions" hidden>
+    <button id="controls" type="button" aria-haspopup="dialog">Controls</button><button id="settings" type="button" aria-haspopup="dialog">Settings</button><button type="button" id="resume">Resume</button>
+    <button type="button" id="return-home">Main menu</button>
+  </div>
+<script type="module" src="wonderland-mission01-game.mjs?v=ultimatum-02"></script>
+<aside id="fury" hidden><img src="expressions/18.webp" alt="Queen"><span id="decree"></span></aside>
+<div id="toys" hidden><button id="toyMode"></button><button id="mechJump" hidden onclick="window.dispatchEvent(new KeyboardEvent('keydown',{code:'KeyJ'}));window.dispatchEvent(new KeyboardEvent('keyup',{code:'KeyJ'}))">Jump</button><button id="toyStomp">F · Stomp</button><button id="toyShoot"></button></div>
+<link rel="stylesheet" href="deco.css"><style>
+#panel .chapters #engine:after{content:'  ◆';font-size:10px}
+#uEnd a{display:block;color:#f9ce78;padding:12px}
+</style><style>
+#panel:has(#story){max-height:calc(100dvh - 24px - env(safe-area-inset-top) - env(safe-area-inset-bottom));overflow-y:auto;touch-action:pan-y;overscroll-behavior:contain}
+#panel .chapters a#engine{display:grid;place-content:center;color:#2b1408;box-sizing:border-box;text-decoration:none;border:3px double #ffe096;padding:7px 3px 7px 14px;min-height:43px;font:bold clamp(12px,1.2vw,15px) Georgia,serif;border-radius:5px}
+#panel .chapters #engine:after{display:none}
+#panel .chapters #engine:nth-child(4):last-child{align-self:stretch}
+#panel .chapters:has(#resume-tax:not([hidden])) #story{grid-column:auto}
+#panel .chapters #chaos{white-space:normal;line-height:1.16}#panel .resources{display:flex;justify-content:space-evenly;gap:4px;font:600 clamp(11px,1.35vw,14px) Georgia,serif;margin:5px auto 0;border-top:1px solid #d1a15560}
+#panel .resources a{display:grid;place-items:center;min-height:42px;color:#ffe09b;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#d1a15590}
+#panel .resources a:hover{color:white}
+#panel a:focus-visible{outline:3px solid white}
+@media(max-height:500px){#panel:has(#story) .small{display:none}#panel:has(#story) .menu-title{max-height:18vh}#panel .resources{margin:0}#panel:has(#story) .menu-title img{max-height:18vh;object-fit:contain}}
+</style></body>
+</html>

@@ -1,5 +1,5 @@
 import { createServer } from 'node:http'
-import { readFileSync, statSync, cpSync, mkdirSync, readdirSync, writeFileSync, lstatSync } from 'node:fs'
+import { readFileSync, statSync, cpSync, mkdirSync, readdirSync, lstatSync } from 'node:fs'
 import { extname, resolve, sep, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -30,7 +30,7 @@ if (mode === 'build') {
   createServer((req,res)=>{
     try {
       const path = decodeURIComponent(new URL(req.url,'http://localhost').pathname).slice(1)
-      if (path.includes('\\') || path.split('/').some(v=>v.startsWith('.')) || (path && !files.includes(path.split('/')[0]))) throw Error()
+      if (path.includes(':') || path.includes('\\') || path.split('/').some(v=>v.startsWith('.')) || (path && !files.includes(path.split('/')[0]))) throw Error()
       let file = resolve(root,path || 'index.html')
       if (!file.startsWith(root + sep)) throw Error()
       if (statSync(file).isDirectory()) {

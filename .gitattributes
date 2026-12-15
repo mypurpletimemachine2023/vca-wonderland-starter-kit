@@ -1,0 +1,8 @@
+# Preserve audited byte hashes on Windows, macOS and Linux.
+vendor/** -text
+*.glb binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.webp binary
+

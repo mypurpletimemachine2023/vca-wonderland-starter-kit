@@ -43,7 +43,7 @@ Use the touch buttons on the sample or open Scene and Inspect in the tablet edit
 | Full campaign logic | [dialogue](game/ult-dialogue.mjs), [kingdom](game/ult-kingdom.mjs), [Tea Tax](game/tax.mjs) |
 | Comic rendering | [game/comic-filter.mjs](game/comic-filter.mjs) |
 
-**What runs in this clone.** Bell Gate is the playable replacement scene. Creator and Play sample use the same scene factory. The game directory also includes the cleared Wonderland campaign source for study. The full-city entry module expects a different DOM and commercial assets. Its asset paths document the production layout. There is no automatic fetch of commercial content when playing the kit. A complete commercial-game rebuild requires separately supplied art, sound, motion clips and model partitions. See [asset rights](ASSET_LICENSES.md).
+**What runs in this clone.** Bell Gate is the playable replacement scene. Creator and Play sample use the same scene factory. The game directory also includes the cleared Wonderland campaign source for study. The full-city entry module expects the [campaign shell](game/campaign.html.txt) and commercial assets. Its asset paths document the production layout. There is no automatic fetch of commercial content when playing the kit. A complete commercial-game rebuild requires separately supplied art, sound, motion clips and model partitions. See [asset rights](ASSET_LICENSES.md).
 
 ## Browser checks
 
