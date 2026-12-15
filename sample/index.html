@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bell Gate · VCA Starter Kit</title>
+<style>
+body { margin:0; overflow:hidden; background:#170d28; color:#ffeba7; font:16px system-ui }
+canvas {display:block;width:100vw;height:100dvh;touch-action:none}
+dialog {color:inherit;background:#250a24;border:1px solid #eac373;border-radius:12px}
+#lens {position:absolute;right:12px;top:68px;display:flex;gap:6px;z-index:3}
+ #lens>*{border:1px solid #f3c57f;background:#231523ed;padding:9px 11px;border-radius:6px;font:600 13px system-ui;color:#fff2d4;cursor:pointer;text-decoration:none}
+ #lens button[aria-pressed=true]{background:#ffd174;color:#321023}
+ @media(max-width:700px){#lens{top:90px}}
+ </style><script type="importmap">{"imports":{"three":"../vendor/three.module.min.js"}}</script><link rel="icon" href="data:,">
+</head>
+<body>
+<canvas></canvas><div id="lens"><a href="../index.html">Kit</a><button id="ink" aria-pressed="false">Comic off</button></div>
+<dialog><p>Graphics paused. Reload to restart the sample.</p><button>Reload</button></dialog>
+<script type="module">
+import {comicFilter} from '../game/comic-filter.mjs';
+import * as T from '../vendor/three.module.min.js';
+import {createScene} from './sample.mjs';
+const canvas=document.querySelector('canvas');
+const dialog=document.querySelector('dialog');
+dialog.querySelector('button').onclick=()=>location.reload();
+try {
+  const game=createScene({T,canvas});
+  const {camera,renderer,scene}=game;
+  const filter=comicFilter(renderer), ink=document.querySelector('#ink');
+  ink.onclick=()=>{const on=filter.toggle();ink.setAttribute('aria-pressed',String(on));ink.textContent=on?'Comic on':'Comic off';ink.blur()};
+  function resize(){
+    camera.aspect=innerWidth/Math.max(1,innerHeight);camera.updateProjectionMatrix();
+    renderer.setSize(innerWidth,innerHeight,false);
+  }
+  resize(); window.addEventListener('resize',resize);
+  let last;
+  document.addEventListener('visibilitychange',()=>last=undefined);
+  renderer.setAnimationLoop(now=>{
+    if(document.hidden)return;
+    game.play(last===undefined?0:(now-last)/1000);
+    last=now;
+    filter.render(scene,camera);
+  });
+  canvas.addEventListener('webglcontextlost',e=>{
+    e.preventDefault();renderer.setAnimationLoop(null);dialog.showModal();
+  });
+  window.addEventListener('pagehide',event=>{
+    if(!event.persisted){renderer.setAnimationLoop(null);filter.dispose?.();game.dispose()}
+  });
+} catch(error) {
+  console.error(error); dialog.showModal();
+}
+</script>
+</body>
+</html>
